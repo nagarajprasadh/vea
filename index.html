@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Visesh Edu Academy: Practice Studios</title>
+<meta name="claude:search" content="Animated learning map for Class X maths and science and Class XII physics with daily questions, streaks, points and revision."><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%2264%22%20height%3D%2264%22%20role%3D%22img%22%20aria-label%3D%22Visesh%20Edu%20Academy%20logo%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2226%22%20fill%3D%22%232e2378%22/%3E%3Cpath%20class%3D%22v%22%20pathLength%3D%221%22%20d%3D%22M18%2030%20L42%2076%20L50%2076%20L50%2062%20L62%2062%20L62%2048%20L74%2048%20L74%2036%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20class%3D%22sp%22%20d%3D%22M77%208%20L80.5%2017.5%20L90%2021%20L80.5%2024.5%20L77%2034%20L73.5%2024.5%20L64%2021%20L73.5%2017.5%20Z%22%20fill%3D%22%23ffb02e%22/%3E%3C/svg%3E"><style>
+:root{--bg:#f3eee2;--card:#fffdf8;--ink:#1d1b38;--mute:#625d6e;--line:#ddd5c2;--acc:#2e2378;--acc2:#d97706;--sh:0 3px 10px rgba(60,45,10,.13)}
+@media (prefers-color-scheme:dark){:root{--bg:#14121f;--card:#1f1c30;--ink:#efecfa;--mute:#aca7c2;--line:#38334f;--acc:#a99cff;--acc2:#ffb347;--sh:none}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:14px 14px 60px}h2{font-size:1.1rem;margin:0 0 4px}.mute{color:var(--mute);font-size:.88rem;margin:.2em 0 .7em}
+.brand{display:flex;gap:12px;align-items:center}.brand div{flex:1;min-width:0}.brand b{display:block;font-size:1.15rem;line-height:1.2}.brand span{color:var(--acc2);font-weight:700;font-size:.85rem}
+button{font:inherit;font-size:.8rem;min-height:40px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 10px;flex:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.stat{background:var(--card);border-radius:14px;padding:10px;text-align:center;box-shadow:var(--sh)}.stat b{display:block;font-size:1.5rem;line-height:1.2}.stat span{font-size:.75rem;color:var(--mute)}
+.xp{height:6px;background:var(--line);border-radius:9px;margin-top:5px;overflow:hidden}.xp i{display:block;height:100%;background:var(--acc2)}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.cont,.pic{display:block;text-decoration:none;background:var(--card);border:2px solid var(--acc2);border-radius:14px;padding:12px 14px;font-weight:700;margin:10px 0;box-shadow:var(--sh)}
+.card{background:var(--card);border-radius:18px;padding:16px;margin:12px 0;box-shadow:var(--sh)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.three a{text-decoration:none;text-align:center;border-radius:12px;padding:10px 4px;color:#fff;font-weight:700;font-size:.92rem}.three a small{display:block;font-weight:400;font-size:.75rem}
+#hero{width:100%;height:auto;display:block;margin:6px 0}#hero text{font-weight:800;fill:#fff;text-anchor:middle}
+.node{cursor:pointer}.node circle{transition:r .2s}.node:hover circle,.node:focus circle{r:50}
+.map{margin:22px 0}.head{display:flex;align-items:center;gap:12px}
+.hub{width:86px;height:86px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;text-decoration:none;flex:none;box-shadow:var(--sh);position:relative;z-index:1;animation:beat 3s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.06)}}
+.tree{margin-left:42px;position:relative;padding-top:6px}
+.tree::before{content:"";position:absolute;left:-2px;top:-4px;bottom:44px;width:5px;background:radial-gradient(circle,var(--c) 2.4px,transparent 3px) 0 0/5px 14px;animation:down .9s linear infinite}
+@keyframes down{to{background-position:0 14px}}
+.row{display:grid;grid-template-columns:repeat(3,1fr);position:relative;padding:14px 0 4px 16px;gap:4px}
+.row::before{content:"";position:absolute;left:0;right:14%;top:2px;height:5px;background:radial-gradient(circle,var(--c) 2.4px,transparent 3px) 0 0/14px 5px;animation:right .9s linear infinite}
+@keyframes right{to{background-position:14px 0}}
+.chip{text-decoration:none;text-align:center;position:relative;font-size:.72rem;line-height:1.25;padding-top:8px}
+.chip::before{content:"";position:absolute;top:-12px;left:50%;height:18px;border-left:2px solid var(--c)}
+.chip i{font-style:normal;width:56px;height:56px;margin:0 auto 4px;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;position:relative;background:radial-gradient(closest-side,var(--card) 80%,transparent 82% 100%),conic-gradient(var(--acc2) var(--p),var(--line) 0);box-shadow:var(--sh);transition:transform .15s}
+.chip:hover i,.chip:active i{transform:scale(1.14)}
+.chip:nth-child(3n+2) i{animation:bob 2.8s ease-in-out .5s infinite}.chip:nth-child(3n) i{animation:bob 2.8s ease-in-out 1s infinite}.chip:nth-child(3n+1) i{animation:bob 2.8s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -4px}}
+.badges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;font-size:.75rem}.badges div{opacity:.35;filter:grayscale(1)}.badges div.on{opacity:1;filter:none}.badges b{display:block;font-size:2rem}
+
+.lg .v{stroke-dasharray:1;animation:draw 1.4s ease both}.lg .sp{transform-origin:77px 21px;animation:tw 2.4s ease-in-out 1.2s infinite}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes tw{50%{transform:scale(1.25) rotate(45deg)}}
+.flow{stroke-dasharray:2 9!important;stroke-linecap:round;stroke-width:4!important;animation:march 1s linear infinite}
+@keyframes march{to{stroke-dashoffset:-22}}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#2e2378;color:#fff;border-radius:30px;padding:10px 20px;font-weight:700;z-index:20;animation:rise 1.8s ease forwards;pointer-events:none;white-space:nowrap}
+@keyframes rise{0%{opacity:0;translate:0 20px}15%,75%{opacity:1;translate:0 0}100%{opacity:0;translate:0 -30px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body.still *{animation-play-state:paused!important}
+</style></head><body><main>
+<header class="brand"><svg class="lg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="58" height="58" role="img" aria-label="Visesh Edu Academy logo"><rect width="100" height="100" rx="26" fill="#2e2378"/><path class="v" pathLength="1" d="M18 30 L42 76 L50 76 L50 62 L62 62 L62 48 L74 48 L74 36" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path class="sp" d="M77 8 L80.5 17.5 L90 21 L80.5 24.5 L77 34 L73.5 24.5 L64 21 L73.5 17.5 Z" fill="#ffb02e"/></svg><div><b>Visesh Edu Academy</b><span>No Luck! All Skill.</span></div><button id="motion" aria-pressed="false">⏸ Motion</button></header>
+<section class="stats" id="stats" aria-label="Your progress"></section>
+<div id="cont"></div>
+<svg id="hero" viewBox="0 0 360 290" role="group" aria-label="Choose a course"></svg>
+<section class="card"><h2>🎯 Today's 5</h2><p class="mute">Five fresh questions every day. About ten minutes.</p><div class="three" id="daily"></div></section>
+<section class="card"><h2>🔁 Revision pile</h2><p class="mute">Questions you miss come back after 1 day, then 3, then 7.</p><div class="three" id="review"></div></section>
+<div id="maps"></div>
+<a class="pic" href="maths.html#pictures">🖼️ Tangents with pictures: two questions, step by step →</a>
+<section class="card"><h2>🏅 Badges</h2><div class="badges" id="badges"></div></section>
+<p class="mute">Progress is saved on this device only. Practice material, AI-generated. Not affiliated with or endorsed by CBSE.</p></main><script>
+const VEA=(()=>{
+ const day=(o=0)=>{const d=new Date(Date.now()+o*864e5);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+ let D={xp:0,streak:0,last:"",day:"",today:{},got:{},rev:{},cont:null};
+ const load=()=>{try{Object.assign(D,JSON.parse(localStorage.getItem("vea1")||"{}"))}catch(e){}if(D.day!=day()){D.day=day();D.today={}}};
+ const save=()=>{try{localStorage.setItem("vea1",JSON.stringify(D))}catch(e){}};
+ load();
+ /* one missed day is forgiven */
+ const streak=()=>D.last&&D.last>=day(-2)?D.streak:0;
+ function toast(t){const e=document.createElement("div");e.className="toast";e.setAttribute("role","status");e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),1900)}
+ function log(course,id,full){
+  load();const k=course+":"+id,was=D.today[k];if(was=="f")return;
+  let xp=0;if(!was)xp=full?10:3;else if(full)xp=7;
+  if(D.last!=day()){D.streak=streak()+1;D.last=day()}
+  if(full){D.got[k]=1;const r=D.rev[k];if(r&&!was){r.box++;if(r.box>2)delete D.rev[k];else r.due=day([0,3,7][r.box])}}
+  else if(!was)D.rev[k]={box:0,due:day(1)};
+  D.today[k]=full?"f":"a";D.xp+=xp;save();if(xp)toast("+"+xp+" points"+(full?" ⭐":""));
+ }
+ const due=c=>Object.keys(D.rev).filter(k=>k.startsWith(c+":")&&D.rev[k].due<=day()).map(k=>+k.split(":")[1]);
+ const daily=(c,n)=>{let h=2166136261;for(const ch of day()+c)h=Math.imul(h^ch.charCodeAt(0),16777619)>>>0;const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;const j=(h>>>16)%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,5)};
+ return {D:()=>D,log,streak,due,daily,toast,cont(href,label){load();D.cont={href,label};save()}};
+})();
+const C={"m": {"n": "Maths", "page": "maths.html", "sub": "Class X · 20 questions", "col": "#2e2378", "pre": "t", "topics": [["Tangents to a Circle", "⭕"], ["Probability", "🎲"], ["Area of Sector and Segment", "🍕"], ["Arithmetic Progression", "📈"], ["Median of Grouped Data", "📊"]], "map": [0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4]}, "s": {"n": "Science", "page": "science.html", "sub": "Class X · 29 key topics", "col": "#0b6b57", "pre": "c", "topics": [["Chemical Reactions and Equations", "⚗️"], ["Acids, Bases and Salts", "🧪"], ["Metals and Non-metals", "🔩"], ["Carbon and its Compounds", "💎"], ["Life Processes", "🫀"], ["Control and Coordination", "🧠"], ["How do Organisms Reproduce?", "🌸"], ["Heredity", "🧬"], ["Light: Reflection and Refraction", "🔍"], ["The Human Eye and the Colourful World", "👁️"], ["Electricity", "💡"], ["Magnetic Effects of Electric Current", "🧲"], ["Our Environment", "🌿"]], "map": [0, 0, 1, 1, 1, 2, 2, 3, 3, 4, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 11, 12, 12]}, "p": {"n": "Physics", "page": "physics.html", "sub": "Class XII · 37 questions · Adhyapana School", "col": "#9a3412", "pre": "c", "topics": [["Electric Charges and Fields", "⚡"], ["Electrostatic Potential and Capacitance", "🔋"], ["Current Electricity", "🔌"], ["Moving Charges and Magnetism", "🧲"], ["Magnetism and Matter", "🧭"], ["Electromagnetic Induction", "🌀"], ["Alternating Current", "〰️"], ["Electromagnetic Waves", "📡"], ["Ray Optics", "🔍"], ["Wave Optics", "🌈"], ["Dual Nature of Radiation and Matter", "☀️"], ["Atoms", "⚛️"], ["Nuclei", "☢️"], ["Semiconductor Electronics", "💻"]], "map": [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 0, 10, 8, 13, 0, 2, 3, 7, 9, 12, 13, 1, 2, 3, 5, 8, 10, 11, 13, 6, 8, 0, 1, 3, 6]}};
+const $=s=>document.querySelector(s),D=VEA.D(),got=Object.keys(D.got),n=got.length,st=VEA.streak(),lvl=Math.floor(D.xp/100)+1;
+$("#stats").innerHTML=`<div class="stat"><b>🔥 ${st}</b><span>day streak (one day off is fine)</span></div><div class="stat"><b>⭐ ${D.xp}</b><span>points · level ${lvl}</span><div class="xp"><i style="width:${D.xp%100}%"></i></div></div><div class="stat"><b>✅ ${n}</b><span>of ${Object.values(C).reduce((a,c)=>a+c.map.length,0)} mastered</span></div>`;
+if(D.cont){const a=document.createElement("a");a.className="cont";a.href=D.cont.href;a.textContent="▶ Continue: "+D.cont.label;$("#cont").appendChild(a)}
+const K=Object.keys(C);
+$("#daily").innerHTML=K.map(k=>{const c=C[k],l=VEA.daily(k,c.map.length),d=l.filter(i=>D.today[k+":"+i]).length;return `<a href="${c.page}#daily" style="background:${c.col}">${c.n}<small>${d==5?"Done ✓":d+" of 5"}</small></a>`}).join("");
+$("#review").innerHTML=K.map(k=>{const c=C[k],d=VEA.due(k).length;return `<a href="${c.page}#review" style="background:${d?c.col:"#77727f"}">${c.n}<small>${d} due</small></a>`}).join("");
+$("#maps").innerHTML=K.map(k=>{const c=C[k],rows=[];const chips=c.topics.map(([t,i],x)=>{const ids=c.map.map((v,j)=>v==x?j:-1).filter(j=>j>=0),d=ids.filter(j=>D.got[k+":"+j]).length;return `<a class="chip" href="${c.page}#${c.pre}${x}"><i style="--p:${ids.length?d/ids.length*100:0}%">${i}</i>${t}</a>`});for(let i=0;i<chips.length;i+=3)rows.push(`<div class="row">${chips.slice(i,i+3).join("")}</div>`);
+ return `<section class="map" id="map-${k}" style="--c:${c.col}"><div class="head"><a class="hub" href="${c.page}">${c.n}<br>→</a><div><h2>${c.n}</h2><p class="mute">${c.sub}</p></div></div><div class="tree">${rows.join("")}</div></section>`}).join("");
+/* hero: hub, rays and travelling arrows */
+const pos=[[62,228],[180,238],[298,228]];
+$("#hero").innerHTML=K.map((k,i)=>{const [x,y]=pos[i],c=C[k],d=`M180 70 Q${180+(x-180)*.95} 100 ${x} ${y}`;return `<path id="r${i}" d="${d}" fill="none" stroke="var(--card)" stroke-width="16"/><path d="${d}" fill="none" stroke="${c.col}" stroke-width="3" class="flow"/>`+[0,1,2].map(j=>`<path d="M-7 -6 L7 0 L-7 6 Z" fill="${c.col}"><animateMotion dur="2.4s" begin="-${j*.8+i*.25}s" repeatCount="indefinite" rotate="auto"><mpath href="#r${i}"/></animateMotion></path>`).join("")}).join("")
++`<circle cx="180" cy="62" r="56" fill="var(--card)" stroke="#2e2378" stroke-width="5"/><g transform="translate(142 24)"><svg class="lg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="76" height="76" role="img" aria-label="Visesh Edu Academy logo"><rect width="100" height="100" rx="26" fill="#2e2378"/><path class="v" pathLength="1" d="M18 30 L42 76 L50 76 L50 62 L62 62 L62 48 L74 48 L74 36" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path class="sp" d="M77 8 L80.5 17.5 L90 21 L80.5 24.5 L77 34 L73.5 24.5 L64 21 L73.5 17.5 Z" fill="#ffb02e"/></svg></g>`
++K.map((k,i)=>{const [x,y]=pos[i],c=C[k],m=c.map.filter((_,j)=>D.got[k+":"+j]).length;return `<a class="node" href="${c.page}" aria-label="${c.n}"><circle cx="${x}" cy="${y}" r="46" fill="${c.col}"/><text x="${x}" y="${y}" font-size="17">${c.n}</text><text x="${x}" y="${y+20}" font-size="12">${m}/${c.map.length}</text></a>`}).join("");
+const B=[["👣","First step",D.xp>0],["🔥","3-day streak",st>=3],["🚀","7-day streak",st>=7],["🎯","25 mastered",n>=25],["🏆","60 mastered",n>=60],["🌈","All three subjects",K.every(k=>got.some(g=>g.startsWith(k+":")))]];
+$("#badges").innerHTML=B.map(b=>`<div class="${b[2]?"on":""}" aria-label="${b[1]}${b[2]?", earned":", locked"}"><b>${b[0]}</b>${b[1]}</div>`).join("");
+let still=matchMedia("(prefers-reduced-motion:reduce)").matches;try{still=still||localStorage.getItem("veaStill")=="1"}catch(e){}
+function motion(){document.body.classList.toggle("still",still);const h=$("#hero");still?h.pauseAnimations():h.unpauseAnimations();$("#motion").textContent=still?"▶ Motion":"⏸ Motion";$("#motion").setAttribute("aria-pressed",still)}
+$("#motion").onclick=()=>{still=!still;try{localStorage.setItem("veaStill",still?"1":"0")}catch(e){}motion()};motion();
+addEventListener("pageshow",e=>{if(e.persisted)location.reload()});
+</script></body></html>

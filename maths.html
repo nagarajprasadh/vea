@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visesh Edu Academy: Class X Maths Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%2264%22%20height%3D%2264%22%20role%3D%22img%22%20aria-label%3D%22Visesh%20Edu%20Academy%20logo%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2226%22%20fill%3D%22%232e2378%22/%3E%3Cpath%20class%3D%22v%22%20pathLength%3D%221%22%20d%3D%22M18%2030%20L42%2076%20L50%2076%20L50%2062%20L62%2062%20L62%2048%20L74%2048%20L74%2036%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20class%3D%22sp%22%20d%3D%22M77%208%20L80.5%2017.5%20L90%2021%20L80.5%2024.5%20L77%2034%20L73.5%2024.5%20L64%2021%20L73.5%2017.5%20Z%22%20fill%3D%22%23ffb02e%22/%3E%3C/svg%3E">
+<meta name="claude:search" content="Interactive Class X maths practice on tangents, probability, sectors, arithmetic progressions and grouped median. A student can learn with hints and steps or take a timed test, and explore diagrams with sliders.">
+<style>
+:root{--bg:#f5f4fb;--card:#fff;--ink:#1d1b38;--mute:#605d7c;--line:#dedcee;--acc:#3b2f8f;--on:#fff;--acc2:#d97706;--ok:#17733f;--no:#b3261e;--soft:#eeecfa;--okbg:#e5f5ec;--nobg:#fdecea;--sh:0 2px 10px rgba(40,30,100,.07)}
+@media (prefers-color-scheme:dark){:root{--bg:#121124;--card:#1b1a33;--ink:#ecebf8;--mute:#aaa7c6;--line:#34325a;--acc:#a99cff;--on:#171334;--acc2:#ffb347;--ok:#74d69d;--no:#ff9189;--soft:#27244a;--okbg:#15342a;--nobg:#3d1f26;--sh:none}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:12px 14px 90px}
+h1{font-size:1.5rem;margin:.2em 0;line-height:1.25}h2{font-size:1.05rem;margin:0 0 .6em}
+.brand{display:flex;gap:10px;align-items:center;margin:4px 0 12px}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:800;font-size:1.1rem;border-bottom:4px solid var(--acc2);flex:none}
+.brand b{display:block;line-height:1.2}.brand span{font-size:.82rem;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0;box-shadow:var(--sh)}
+button{font:inherit;min-height:46px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 16px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--acc)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:700}
+button.on{border-color:var(--acc);background:var(--soft);font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+button.opt:disabled{opacity:.9}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin:8px 0}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:8px 0}
+.opt i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--soft);display:grid;place-items:center;flex:none;font-weight:700}
+.opt.on i{background:var(--acc);color:var(--on)}
+.opt.good{border-color:var(--ok);background:var(--okbg)}.opt.bad{border-color:var(--no);background:var(--nobg)}
+.topic{display:flex;gap:8px;margin:8px 0}
+.topic .go{flex:1;display:flex;gap:12px;align-items:center;text-align:left}
+.ico{width:40px;height:40px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-weight:700;color:var(--acc);flex:none}
+.topic small{display:block;color:var(--mute);font-weight:400}
+input[type=text]{font:inherit;width:130px;min-height:46px;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input.name{width:100%}
+input[type=range]{width:100%;height:32px;accent-color:var(--acc)}
+.mute{color:var(--mute);font-size:.9rem}.stars{color:var(--acc2);letter-spacing:2px}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--no);font-weight:600}
+.banner{border-radius:12px;padding:10px 14px;margin:10px 0;font-weight:700}
+.banner.ok{background:var(--okbg)}.banner.no{background:var(--nobg)}
+.q{font-size:1.08rem;margin:6px 0 10px}
+.step{border-left:4px solid var(--acc);padding:8px 12px;margin:8px 0;background:var(--soft);border-radius:0 10px 10px 0}
+table{border-collapse:collapse;width:100%;font-size:.88rem;text-align:center}td,th{border:1px solid var(--line);padding:5px}
+.scroll{overflow-x:auto}
+svg{width:100%;height:auto;max-height:320px;touch-action:none}
+svg text{fill:var(--ink);font-size:13px}
+.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.grid6 div{border:1px solid var(--line);border-radius:6px;text-align:center;font-size:.8rem;padding:7px 0}
+.grid6 div.hit{background:var(--acc);color:var(--on)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc2)}
+.top{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+#clock{font-variant-numeric:tabular-nums;font-size:1.15rem}#clock.low{color:var(--no)}
+.pal{display:flex;gap:6px;overflow-x:auto;padding:4px 2px}
+.pal button{min-height:40px;min-width:40px;padding:0;border-radius:50%;flex:none;font-size:.9rem}
+.pal .done{background:var(--soft);border-color:var(--acc)}.pal .good{background:var(--okbg);border-color:var(--ok)}.pal .bad{background:var(--nobg);border-color:var(--no)}
+.pal .now{outline:3px solid var(--acc2);outline-offset:-1px;font-weight:800}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));z-index:3}
+.nav div{max-width:692px;margin:0 auto;display:grid;grid-template-columns:1fr 2fr;gap:10px}
+.ring{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;margin:6px auto 12px}
+.ring div{width:104px;height:104px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:1.8rem;font-weight:800}
+summary{cursor:pointer;font-weight:600}
+.hl{display:inline-block;margin:0 0 10px;color:var(--acc);font-weight:600}
+
+.lg .v{stroke-dasharray:1;animation:draw 1.4s ease both}.lg .sp{transform-origin:77px 21px;animation:tw 2.4s ease-in-out 1.2s infinite}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes tw{50%{transform:scale(1.25) rotate(45deg)}}
+.flow{stroke-dasharray:2 9!important;stroke-linecap:round;stroke-width:4!important;animation:march 1s linear infinite}
+@keyframes march{to{stroke-dashoffset:-22}}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#2e2378;color:#fff;border-radius:30px;padding:10px 20px;font-weight:700;z-index:20;animation:rise 1.8s ease forwards;pointer-events:none;white-space:nowrap}
+@keyframes rise{0%{opacity:0;translate:0 20px}15%,75%{opacity:1;translate:0 0}100%{opacity:0;translate:0 -30px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body.still *{animation-play-state:paused!important}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), app=$("#app");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const TOPICS=["Tangents to a Circle","Probability","Area of Sector and Segment","Arithmetic Progression","Median of Grouped Data"];
+const FORM=[
+["Tangent is perpendicular to the radius at the point of contact.","Tangents from an external point are equal: PA = PB.","∠APB + ∠AOB = 180°.","PA² = OP² − r²."],
+["P(E) = favourable outcomes ÷ total outcomes.","0 ≤ P(E) ≤ 1 and P(E) + P(not E) = 1.","Two dice: 36 outcomes.","52 cards: 26 red, 26 black, 12 face cards."],
+["Sector area = θ/360 × πr².","Arc length = θ/360 × 2πr.","Minor segment = sector − triangle.","Major segment = πr² − minor segment."],
+["nth term: aₙ = a + (n − 1)d.","Sum: Sₙ = n/2 × [2a + (n − 1)d].","With last term l: Sₙ = n/2 × (a + l).","aₙ = Sₙ − Sₙ₋₁."],
+["Median = l + ((n/2 − cf) / f) × h.","Median class: first class whose cumulative frequency exceeds n/2.","cf is taken from the class before the median class.","Mode = 3 Median − 2 Mean."]];
+const tbl=(c,f)=>`<div class="scroll"><table><tr><th>Class</th>${c.map(x=>`<td>${x}</td>`).join("")}</tr><tr><th>Frequency</th>${f.map(x=>`<td>${x}</td>`).join("")}</tr></table></div>`;
+const P=(label,ans)=>({label,ans});
+// t topic, m marks, s stars
+const Q=[
+{t:0,m:1,s:3,q:"A point P is 13 cm from the centre of a circle of radius 5 cm. The length of the tangent from P is",mc:["8 cm","12 cm","18 cm","√194 cm"],c:1,h:"The radius meets the tangent at 90°. Which side is the hypotenuse?",sol:["PA² = OP² − r² = 169 − 25 = 144","PA = 12 cm"]},
+{t:0,m:2,s:3,q:"PA and PB are tangents to a circle with centre O. If ∠APB = 50°, find ∠OAB.",p:[P("∠OAB (degrees)",25)],h:"PA = PB, so triangle PAB is isosceles. Also OA ⟂ PA.",sol:["PA = PB, so ∠PAB = ∠PBA = (180° − 50°)/2 = 65°","OA ⟂ PA, so ∠OAP = 90°","∠OAB = 90° − 65° = 25°"]},
+{t:0,m:3,s:2,q:"Prove that a parallelogram circumscribing a circle is a rhombus. The circle touches AB, BC, CD, DA at P, Q, R, S. Tap the steps in the correct order.",order:["Tangents from an external point are equal: AP = AS, BP = BQ, CR = CQ, DR = DS","Adding: (AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ), so AB + CD = AD + BC","ABCD is a parallelogram: AB = CD and AD = BC, so 2AB = 2AD and AB = AD","Adjacent sides are equal, so ABCD is a rhombus"],h:"Start with what you know about tangents from each vertex."},
+{t:0,m:5,s:3,q:"(i) Prove that tangents PA and PB from an external point P to a circle with centre O are equal. Tap the steps in order. (ii) Triangle ABC circumscribes a circle of radius 4 cm. The point of contact D divides BC into BD = 8 cm and DC = 6 cm. Find AB and AC.",order:["In △OAP and △OBP: OA = OB (radii) and OP = OP (common)","∠OAP = ∠OBP = 90° (tangent ⟂ radius)","So △OAP ≅ △OBP (RHS)","Therefore PA = PB (CPCT)"],p:[P("AB (cm)",15),P("AC (cm)",13)],h:"For (ii) let AF = AE = x. Write the area twice: by Heron and as r × s.",sol:["AF = AE = x, BF = BD = 8, CE = CD = 6, so AB = x + 8, AC = x + 6, BC = 14","s = x + 14","Heron: area = √[48x(x + 14)] and also area = r × s = 4(x + 14)","48x(x + 14) = 16(x + 14)², so 3x = x + 14 and x = 7","AB = 15 cm, AC = 13 cm"]},
+{t:1,m:1,s:3,q:"Two dice are thrown together. The probability that the sum is 8 is",mc:["1/6","5/36","1/9","7/36"],c:1,h:"List the pairs that add to 8.",sol:["(2,6), (3,5), (4,4), (5,3), (6,2): 5 outcomes out of 36","P = 5/36"]},
+{t:1,m:2,s:2,q:"A box has 90 discs numbered 1 to 90. One is drawn at random. Find the probability that it bears (i) a two-digit number (ii) a perfect square.",p:[P("(i)",0.9),P("(ii)",0.1)],h:"Two-digit numbers start at 10. Squares run 1, 4, 9, …",sol:["(i) 10 to 90 gives 81 numbers: P = 81/90 = 9/10","(ii) 1, 4, 9, …, 81 gives 9 squares: P = 9/90 = 1/10"]},
+{t:1,m:3,s:2,q:"The jack, queen and king of spades are removed from a pack of 52 cards. One card is drawn from the rest. Find the probability of (i) a face card (ii) a queen (iii) a black card.",p:[P("(i)",9/49),P("(ii)",3/49),P("(iii)",23/49)],h:"First count how many cards are left.",sol:["Cards left = 52 − 3 = 49","Face cards = 12 − 3 = 9, so P = 9/49","Queens = 4 − 1 = 3, so P = 3/49","Black = 26 − 3 = 23, so P = 23/49"]},
+{t:1,m:4,s:1,q:"Case study: a spinner has 8 equal parts numbered 1 to 8. Find (i) P(odd number) (ii) P(number greater than 2) (iii) P(a prime or a multiple of 4).",p:[P("(i)",0.5),P("(ii)",0.75),P("(iii)",0.75)],h:"Primes up to 8: 2, 3, 5, 7.",sol:["(i) 1, 3, 5, 7: P = 1/2","(ii) 3 to 8: P = 6/8 = 3/4","(iii) 2, 3, 4, 5, 7, 8: P = 6/8 = 3/4"],extra:"Alternative for part (iii) in the booklet: a bag has 5 red balls and some blue balls. P(blue) is double P(red). The number of blue balls is 10, since x/(5 + x) = 2 × 5/(5 + x)."},
+{t:2,m:1,s:2,q:"The area of a quadrant of a circle of radius 7 cm is (π = 22/7)",mc:["11 cm²","38.5 cm²","77 cm²","154 cm²"],c:1,h:"A quadrant is one quarter of the circle.",sol:["Area = 1/4 × 22/7 × 7 × 7 = 38.5 cm²"]},
+{t:2,m:2,s:1,q:"The minute hand of a clock is 14 cm long. Find the area it sweeps in 5 minutes. (π = 22/7)",p:[P("Area (cm²)",154/3)],h:"How many degrees does the minute hand turn in one minute?",sol:["Angle = 360°/60 × 5 = 30°","Area = 30/360 × 22/7 × 14 × 14 = 154/3 cm² ≈ 51.33 cm²"]},
+{t:2,m:3,s:2,q:"A chord of a circle of radius 10 cm subtends a right angle at the centre. Find (i) the area of the minor segment (ii) the area of the major sector. (π = 3.14)",p:[P("(i) cm²",28.5),P("(ii) cm²",235.5)],h:"Minor segment = sector − triangle.",sol:["Minor sector = 90/360 × 3.14 × 100 = 78.5 cm²","Triangle = 1/2 × 10 × 10 = 50 cm²","(i) 78.5 − 50 = 28.5 cm²","(ii) 314 − 78.5 = 235.5 cm²"]},
+{t:2,m:5,s:3,q:"In a circle of radius 21 cm, chord AB subtends 60° at the centre. Find the minor arc, the minor sector area and both segment areas. (π = 22/7, √3 = 1.732)",p:[P("Arc (cm)",22),P("Sector (cm²)",231),P("Minor segment",40.05),P("Major segment",1345.95)],h:"With a 60° angle and two radii, what kind of triangle is OAB?",sol:["Arc = 60/360 × 2 × 22/7 × 21 = 22 cm","Sector = 60/360 × 22/7 × 441 = 231 cm²","OAB is equilateral: area = √3/4 × 441 = 190.95 cm²","Minor segment = 231 − 190.95 = 40.05 cm²","Major segment = 1386 − 40.05 = 1345.95 cm²"]},
+{t:3,m:1,s:2,q:"The 10th term of the AP 2, 7, 12, … is",mc:["45","47","50","52"],c:1,h:"aₙ = a + (n − 1)d",sol:["a = 2, d = 5","a₁₀ = 2 + 9 × 5 = 47"]},
+{t:3,m:2,s:2,q:"Which term of the AP 21, 18, 15, … is −81?",p:[P("n",35)],h:"d is negative. Solve aₙ = −81.",sol:["21 + (n − 1)(−3) = −81","n − 1 = 34, so n = 35"]},
+{t:3,m:3,s:1,q:"Find the sum of the first 24 terms of the AP whose nth term is aₙ = 3 + 2n.",p:[P("S₂₄",672)],h:"Find the first and 24th terms.",sol:["a₁ = 5 and a₂₄ = 51","S₂₄ = 24/2 × (5 + 51) = 672"]},
+{t:3,m:5,s:3,q:"The sum of the 4th and 8th terms of an AP is 24 and the sum of the 6th and 10th terms is 44. Find the first three terms and the sum of the first 10 terms.",p:[P("1st term",-13),P("2nd term",-8),P("3rd term",-3),P("S₁₀",95)],h:"Write both conditions using a and d, then subtract.",sol:["a + 5d = 12 … (1)","a + 7d = 22 … (2)","d = 5 and a = −13","Terms: −13, −8, −3","S₁₀ = 5 × (−26 + 45) = 95"]},
+{t:4,m:1,s:2,q:"The lower limit of the median class is"+tbl(["0–10","10–20","20–30","30–40","40–50"],[5,8,12,9,6]),mc:["10","20","30","40"],c:1,h:"Find n/2, then add frequencies until you pass it.",sol:["n = 40, so n/2 = 20","Cumulative: 5, 13, 25. The median class is 20–30","Lower limit = 20"]},
+{t:4,m:2,s:3,q:"The mode of a distribution is 24.5 and its mean is 29.75. Find the median using the empirical relation.",p:[P("Median",28)],h:"Mode = 3 Median − 2 Mean",sol:["24.5 = 3 Median − 59.5","3 Median = 84, so Median = 28"]},
+{t:4,m:3,s:2,q:"Find the median marks of 50 students."+tbl(["0–20","20–40","40–60","60–80","80–100"],[6,9,15,12,8]),p:[P("Median",160/3)],h:"Build the cumulative frequency first.",sol:["Cumulative: 6, 15, 30, 42, 50","n/2 = 25, so the median class is 40–60","l = 40, cf = 15, f = 15, h = 20","Median = 40 + (10/15) × 20 = 53.33"]},
+{t:4,m:5,s:3,q:"The median is 32.5 and the total frequency is 40. Find x and y."+tbl(["0–10","10–20","20–30","30–40","40–50","50–60","60–70"],["x",5,9,12,"y",3,2]),p:[P("x",3),P("y",6)],h:"32.5 lies in 30–40. What is cf for that class?",sol:["x + y + 31 = 40, so x + y = 9","l = 30, cf = x + 14, f = 12, h = 10","32.5 = 30 + (20 − x − 14)/12 × 10","6 − x = 3, so x = 3 and y = 6"]}
+];
+const BRAND=`<div class="brand"><svg class="lg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="46" height="46" role="img" aria-label="Visesh Edu Academy logo"><rect width="100" height="100" rx="26" fill="#2e2378"/><path class="v" pathLength="1" d="M18 30 L42 76 L50 76 L50 62 L62 62 L62 48 L74 48 L74 36" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path class="sp" d="M77 8 L80.5 17.5 L90 21 L80.5 24.5 L77 34 L73.5 24.5 L64 21 L73.5 17.5 Z" fill="#ffb02e"/></svg><div><b>Visesh Edu Academy</b><span>CBSE Class X Mathematics</span></div></div><a class="hl" href="index.html">⌂ All courses</a>`;
+const ICON=["◯","⚂","◔","aₙ","x̃"];
+let ask="";
+const star=n=>"★".repeat(n)+"☆".repeat(3-n);
+let S={view:"home",name:"",mode:"learn",only3:false,mins:40};
+let run=null,timer=null,best={};
+try{best=JSON.parse(localStorage.getItem("sopanBest")||"{}")}catch(e){}
+
+function home(){
+ clearInterval(timer);run=null;ask="";
+ const b=(on,txt,fn)=>`<button class="${on?"on":""}" aria-pressed="${on}" onclick="${fn}">${txt}</button>`;
+ app.innerHTML=`${BRAND}<h1>Five Must-Know Topics</h1><p class="mute">20 board-style questions. Pick a mode, then a topic.</p>
+ <div class="card"><h2><label for="who">Your name (optional)</label></h2><input type="text" id="who" class="name" value="${esc(S.name)}" oninput="S.name=this.value"></div>
+ <div class="card"><h2>Mode</h2><div class="seg">${b(S.mode=="learn","📘 Learn","set('mode','learn')")}${b(S.mode=="test","⏱ Timed test","set('mode','test')")}</div>
+ <p class="mute">${S.mode=="learn"?"Hints, instant checking and solutions one step at a time.":"No hints. Answers and solutions appear at the end."}</p>
+ ${S.mode=="test"?`<div class="seg">${[20,40,60].map(m=>b(S.mins==m,m+" min",`set('mins',${m})`)).join("")}</div>`:""}
+ <div class="seg">${b(!S.only3,"All questions","set('only3',false)")}${b(S.only3,"★★★ only","set('only3',true)")}</div></div>
+ <div class="card"><h2>Topics</h2>${TOPICS.map((t,i)=>{const n=Q.filter(q=>q.t==i&&(!S.only3||q.s==3)).length;return `<div class="topic"><button class="go" onclick="start(${i})"><span class="ico" aria-hidden="true">${ICON[i]}</span><span><b>${t}</b><small>${n} question${n>1?"s":""}${best[i]!=null?` · best ${best[i]}%`:""}</small></span></button><button onclick="lab(${i})" aria-label="Explore ${t}">Explore</button></div>`}).join("")}
+ <button style="width:100%;margin:6px 0" onclick="pics(0,1)">🖼 Tangents with pictures</button><button class="pri" style="width:100%;margin-top:6px" onclick="start(-1)">Start mixed practice: all topics</button></div>
+ <p class="mute">Stars show suggested priority. Practice material, AI-generated. Not affiliated with or endorsed by CBSE.</p>`;
+ scrollTo(0,0);
+}
+function set(k,v){S[k]=v;home()}
+
+function start(t){
+ const list=Q.map((q,i)=>i).filter(i=>(t<0||Q[i].t==t)&&(!S.only3||Q[i].s==3));
+ if(!list.length){return}
+ run={t,list,i:0,mode:S.mode,res:{},st:{},end:Date.now()+S.mins*60000,done:false};
+ clearInterval(timer);
+ if(run.mode=="test")timer=setInterval(tick,500);
+ show();scrollTo(0,0);
+}
+function left(){const s=Math.max(0,Math.ceil((run.end-Date.now())/1000));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")}
+function tick(){if(!run||run.done)return;const el=$("#clock");if(el){el.textContent=left();el.classList.toggle("low",run.end-Date.now()<60000)}if(Date.now()>=run.end)finish()}
+function state(k){return run.st[k]||(run.st[k]={v:[],mc:null,seq:[],mix:null,hint:false,steps:0,checked:false,tries:0})}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}if(a.every((x,i)=>x==i))a.push(a.shift());return a}
+function num(s){s=String(s||"").replace(/−/g,"-").replace(/,/g,"").trim();const m=s.match(/^(-?\d*\.?\d+)\s*\/\s*(\d*\.?\d+)$/);if(m)return +m[1]/+m[2];return /^-?\d*\.?\d+$/.test(s)?+s:NaN}
+const right=(v,a)=>Math.abs(num(v)-a)<=(Math.abs(a)<1?0.005:0.02);
+function items(q,s){ // list of true/false per marked item
+ const r=[];
+ if(q.mc)r.push(s.mc==q.c);
+ if(q.order)r.push(s.seq.length==q.order.length&&s.seq.every((x,i)=>x==i));
+ if(q.p)q.p.forEach((p,i)=>r.push(right(s.v[i],p.ans)));
+ return r;
+}
+const score=(q,s)=>{const r=items(q,s);return Math.round(q.m*r.filter(Boolean).length/r.length*10)/10};
+
+const answered=(q,s)=>s.mc!=null||s.seq.length>0||s.v.some(x=>String(x||"").trim());
+function show(){
+ const k=run.list[run.i],q=Q[k],s=state(k),learn=run.mode=="learn",lock=learn&&s.checked,last=run.i==run.list.length-1;
+ if(q.order&&!s.mix)s.mix=shuffle(q.order.length);
+ const r=s.checked?items(q,s):null;
+ const mark=ok=>ok?'<span class="ok">✓ Correct</span>':'<span class="no">✗ Not yet</span>';
+ const pal=run.list.map((x,n)=>{const t=state(x),p=Q[x];let c=answered(p,t)?"done":"",w=c?"answered":"not answered";
+  if(learn&&run.res[x]!=null){const full=run.res[x]==p.m;c=full?"good":"bad";w=full?"full marks":"to revise"}
+  return `<button class="${c}${n==run.i?" now":""}" aria-label="Question ${n+1}, ${w}" onclick="jump(${n})">${n+1}</button>`}).join("");
+ let h=`<div class="top"><div class="head"><button onclick="leave()">✕ Exit</button><span><b>${TOPICS[q.t]}</b></span>${learn?'<span class="mute">Learn</span>':`<b id="clock" class="${run.end-Date.now()<60000?"low":""}">${left()}</b>`}</div><div class="pal">${pal}</div></div>`;
+ if(ask){const n=run.list.filter(x=>!answered(Q[x],state(x))).length;
+  h+=`<div class="card" role="alertdialog"><h2>${ask=="exit"?"Leave this session?":"Submit your test?"}</h2><p>${ask=="exit"?"Your answers in this session will be lost.":n?n+" question"+(n>1?"s are":" is")+" still unanswered.":"All questions are answered."}</p><div class="seg"><button onclick="ask='';show()">Keep going</button><button class="pri" onclick="${ask=="exit"?"home()":"finish()"}">${ask=="exit"?"Leave":"Submit"}</button></div></div>`}
+ h+=`<div class="card"><div class="mute">Question ${run.i+1} of ${run.list.length} · ${q.m} mark${q.m>1?"s":""} · <span class="stars">${star(q.s)}</span></div><div class="q">${q.q}</div>`;
+ if(q.mc)h+=q.mc.map((o,i)=>`<button class="opt ${s.mc==i?(r?(i==q.c?"good":"bad"):"on"):""}" aria-pressed="${s.mc==i}" ${lock?"disabled":""} onclick="pick(${i})"><i>${"ABCD"[i]}</i>${o}</button>`).join("");
+ if(q.order){
+  h+=`<p class="mute">Your proof (tap a step to remove it)</p>`+(s.seq.length?"":`<p class="mute">Nothing added yet.</p>`)+s.seq.map((x,n)=>`<button class="opt on" ${lock?"disabled":""} onclick="unseq(${n})"><i>${n+1}</i>${q.order[x]}</button>`).join("");
+  const rest=s.mix.filter(x=>!s.seq.includes(x));
+  if(rest.length)h+=`<p class="mute">Tap the next step</p>`+rest.map(x=>`<button class="opt" ${lock?"disabled":""} onclick="seq(${x})"><i>＋</i>${q.order[x]}</button>`).join("");
+  if(r)h+=mark(r[0]);
+ }
+ if(q.p){h+=q.p.map((p,i)=>`<div class="row"><label style="min-width:130px" for="a${i}">${p.label}</label><input type="text" id="a${i}" autocomplete="off" enterkeyhint="done" value="${esc(s.v[i]||"")}" ${lock?"readonly":""} oninput="state(${k}).v[${i}]=this.value" onkeydown="if(event.key=='Enter'&&run.mode=='learn')check()">${r?mark(r[q.mc||q.order?i+1:i]):""}</div>`).join("")+`<p class="mute">Fractions (9/49) and decimals both work. Round decimals to 2 places.</p>`}
+ if(r){const full=r.every(Boolean);h+=`<div class="banner ${full?"ok":"no"}" role="status">${full?"Well done! All correct.":"Not quite. Try a hint or the next step."}</div>`}
+ if(q.extra&&learn&&s.checked)h+=`<p class="mute">${q.extra}</p>`;
+ if(learn){
+  const sol=q.sol||q.order;
+  h+=`<div class="seg">${s.checked?`<button onclick="retry()">↺ Try again</button>`:`<button class="pri" onclick="check()">Check answer</button>`}</div><div class="seg"><button onclick="hint()">💡 Hint</button><button onclick="step()" ${s.steps>=sol.length?"disabled":""}>Step ${Math.min(s.steps+1,sol.length)} of ${sol.length}</button></div>`;
+  if(s.hint)h+=`<div class="step">💡 ${q.h}</div>`;
+  h+=sol.slice(0,s.steps).map(x=>`<div class="step">${x}</div>`).join("");
+ }
+ h+=`</div>`;
+ if(learn)h+=`<details class="card"><summary>Formula card</summary>${FORM[q.t].map(f=>`<p>${f}</p>`).join("")}</details>`;
+ h+=`<div class="nav"><div><button onclick="go(-1)" ${run.i?"":"disabled"}>← Back</button>${!last?`<button class="pri" onclick="go(1)">Next →</button>`:`<button class="pri" onclick="${learn?"finish()":"submit()"}">${learn?"See results":"Submit test"}</button>`}</div></div>`;
+ app.innerHTML=h;
+ const n=$(".pal .now");if(n)n.parentNode.scrollLeft=n.offsetLeft-n.parentNode.clientWidth/2;
+}
+function jump(n){run.i=n;ask="";show();scrollTo(0,0)}
+function leave(){ask="exit";show();scrollTo(0,0)}
+function submit(){ask="submit";show();scrollTo(0,0)}
+const cur=()=>state(run.list[run.i]);
+function pick(i){cur().mc=i;show()}
+function seq(x){cur().seq.push(x);show()}
+function unseq(n){cur().seq.splice(n,1);show()}
+function hint(){cur().hint=true;show()}
+function step(){cur().steps++;show()}
+function check(){
+ const k=run.list[run.i],s=cur();
+ // first attempt counts; solutions opened before checking earn no score
+ if(run.res[k]==null)run.res[k]=s.steps?0:score(Q[k],s);
+ s.checked=true;show();
+}
+function retry(){cur().checked=false;show()}
+function go(d){run.i+=d;ask="";show();scrollTo(0,0)}
+function finish(){
+ if(!run||run.done)return;run.done=true;clearInterval(timer);
+ let got=0,max=0;const wrong=[];
+ run.list.forEach(k=>{const q=Q[k];
+  const sc=run.mode=="test"?score(q,state(k)):(run.res[k]||0);
+  got+=sc;max+=q.m;if(sc<q.m)wrong.push({k,sc})});
+ if(run.t>=0&&!S.only3){const pc=Math.round(got/max*100);best[run.t]=Math.max(best[run.t]||0,pc);try{localStorage.setItem("sopanBest",JSON.stringify(best))}catch(e){}}
+ const pc=Math.round(got/max*100),who=S.name.trim();
+ let h=`${BRAND}<div class="card" style="text-align:center"><h1>${pc==100?"Full marks":pc>=75?"Great work":pc>=40?"Good effort":"Keep practising"}${who?", "+esc(who):""}</h1><div class="ring" style="background:conic-gradient(var(--acc2) ${pc}%,var(--line) 0)"><div>${pc}%</div></div><p>${Math.round(got*10)/10} out of ${max} marks</p></div>`;
+ h+=`<div class="row">${wrong.length?`<button class="pri" id="again">Retry the ${wrong.length} to revise</button>`:""}<button onclick="home()">Choose another topic</button></div>`;
+ h+=wrong.map(({k,sc})=>{const q=Q[k];return `<details class="card"><summary>Q${k+1}: ${TOPICS[q.t]} (${sc}/${q.m})</summary><div>${q.q}</div>${q.mc?`<p class="ok">Answer: ${q.mc[q.c]}</p>`:""}${q.order?q.order.map((x,i)=>`<div class="step">${i+1}. ${x}</div>`).join(""):""}${(q.sol||[]).map(x=>`<div class="step">${x}</div>`).join("")}</details>`}).join("")||`<p class="ok">Full marks. Well done!</p>`;
+ app.innerHTML=h;scrollTo(0,0);
+ const a=$("#again");if(a)a.onclick=()=>{ask="";run={t:run.t,list:wrong.map(x=>x.k),i:0,mode:"learn",res:{},st:{},done:false};show();scrollTo(0,0)};
+}
+
+/* Explore labs: each diagram is computed from the sliders */
+const sl=(id,label,min,max,val,st=1)=>`<label>${label}: <b id="${id}v">${val}</b><input type="range" id="${id}" min="${min}" max="${max}" step="${st}" value="${val}"></label>`;
+const V=id=>+$("#"+id).value;
+const f2=x=>(Math.round((x+1e-9)*100)/100).toString();
+const line=(a,b,c="var(--ink)")=>`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${c}" stroke-width="2"/>`;
+const tx=(x,y,t)=>`<text x="${x}" y="${y}">${t}</text>`;
+function lab(t){
+ const ctl=[
+  sl("d","Distance OP (cm)",6,20,13)+sl("r","Radius (cm)",2,5,5),
+  sl("sum","Target sum of two dice",2,12,8),
+  sl("th","Angle at centre (degrees)",10,180,60,5)+sl("rad","Radius (cm)",7,28,21,7),
+  sl("a","First term a",-20,20,2)+sl("dd","Common difference d",-10,10,5)+sl("n","Number of terms n",1,20,10),
+  [5,8,12,9,6].map((v,i)=>sl("f"+i,`Frequency of ${i*10}–${i*10+10}`,1,20,v)).join("")][t];
+ app.innerHTML=`${BRAND}<button onclick="home()">← Home</button><h1>Explore: ${TOPICS[t]}</h1><div class="card"><div id="out" aria-live="polite"></div>${ctl}</div><div class="card">${FORM[t].map(f=>`<p>${f}</p>`).join("")}</div><button class="pri" onclick="start(${t})">Now try the questions</button>`;
+ const draw=()=>{document.querySelectorAll("input[type=range]").forEach(e=>$("#"+e.id+"v").textContent=e.value);$("#out").innerHTML=LAB[t]()};
+ document.querySelectorAll("input[type=range]").forEach(e=>e.oninput=draw);draw();scrollTo(0,0);
+}
+const LAB=[
+()=>{const d=V("d"),r=V("r"),k=13,O=[110,130],Px=[110+d*k,130],R=r*k,a=Math.acos(r/d),A=[110+R*Math.cos(a),130-R*Math.sin(a)],B=[A[0],260-A[1]],L=Math.sqrt(d*d-r*r),ang=2*Math.asin(r/d)*180/Math.PI;
+ return `<svg viewBox="0 0 400 260" role="img" aria-label="Two tangents from P"><circle cx="110" cy="130" r="${R}" fill="none" stroke="var(--acc)" stroke-width="2"/>${line(Px,A,"var(--acc2)")}${line(Px,B,"var(--acc2)")}${line(O,A)}${line(O,B)}${line(O,Px,"var(--mute)")}${tx(92,134,"O")}${tx(Px[0]+6,134,"P")}${tx(A[0]-4,A[1]-7,"A")}${tx(B[0]-4,B[1]+16,"B")}</svg><p>PA = PB = <b>${f2(L)} cm</b><br>∠APB = ${f2(ang)}°, ∠AOB = ${f2(180-ang)}°, total 180°</p>`},
+()=>{const s=V("sum");let c=0,g="";for(let i=1;i<=6;i++)for(let j=1;j<=6;j++){const h=i+j==s;if(h)c++;g+=`<div class="${h?"hit":""}">${i},${j}</div>`}return `<div class="grid6">${g}</div><p>P(sum = ${s}) = <b>${c}/36</b></p>`},
+()=>{const th=V("th"),r=V("rad"),a=th*Math.PI/180,R=100,O=[150,125],pt=x=>[150+R*Math.cos(x),125-R*Math.sin(x)],A=pt(Math.PI/2-a/2),B=pt(Math.PI/2+a/2),pi=22/7,sec=th/360*pi*r*r,tri=th==60?1.732/4*r*r:.5*r*r*Math.sin(a);
+ return `<svg viewBox="0 0 300 240" role="img" aria-label="Sector and segment"><circle cx="150" cy="125" r="100" fill="none" stroke="var(--mute)"/><path d="M${O} L${A} A100 100 0 0 0 ${B} Z" fill="var(--soft)" stroke="var(--acc)"/><path d="M${A} A100 100 0 0 0 ${B} Z" fill="var(--acc2)" opacity=".55"/>${line(A,B)}${tx(146,142,"O")}${tx(A[0]+5,A[1],"A")}${tx(B[0]-14,B[1],"B")}</svg><p>Arc = ${f2(th/360*2*pi*r)} cm<br>Sector = ${f2(sec)} cm²<br>Triangle = ${f2(tri)} cm²<br><b>Minor segment (shaded dark) = ${f2(sec-tri)} cm²</b><br>Major segment = ${f2(pi*r*r-sec+tri)} cm²<br><span class="mute">π = 22/7. At 60° the triangle uses √3 = 1.732, as in the booklet. Other angles use ½r² sin θ.</span></p>`},
+()=>{const a=V("a"),d=V("dd"),n=V("n"),T=[...Array(n).keys()].map(i=>a+i*d),m=Math.max(1,...T.map(Math.abs)),w=380/n;
+ return `<svg viewBox="0 0 400 200" role="img" aria-label="Bar chart of terms">${line([5,100],[395,100],"var(--mute)")}${T.map((v,i)=>`<rect x="${10+i*w}" y="${v>=0?100-v/m*85:100}" width="${w*.75}" height="${Math.abs(v)/m*85}" fill="var(--acc)"/>`).join("")}</svg><p>Terms: ${T.join(", ")}<br>aₙ = <b>${T[n-1]}</b>, Sₙ = <b>${T.reduce((x,y)=>x+y,0)}</b></p>`},
+()=>{const f=[0,1,2,3,4].map(i=>V("f"+i)),n=f.reduce((a,b)=>a+b),cf=[];f.reduce((a,b,i)=>cf[i]=a+b,0);const k=cf.findIndex(c=>c>n/2),p=k?cf[k-1]:0,med=k*10+(n/2-p)/f[k]*10;
+ return `<div class="scroll"><table><tr><th>Class</th><th>f</th><th>cf</th></tr>${f.map((v,i)=>`<tr style="${i==k?"background:var(--soft);font-weight:700":""}"><td>${i*10}–${i*10+10}</td><td>${v}</td><td>${cf[i]}</td></tr>`).join("")}</table></div><p>n/2 = ${n/2}. Median class: ${k*10}–${k*10+10}<br>Median = ${k*10} + (${n/2} − ${p})/${f[k]} × 10 = <b>${f2(med)}</b></p>`}
+];
+/* Learn with pictures: drawn to scale */
+const PIC=[
+{t:"Length of a tangent",q:"A point P is 13 cm from the centre of a circle of radius 5 cm. Find the length of the tangent from P. (a) 8 cm (b) 12 cm (c) 18 cm (d) √194 cm",
+s:[["Draw what is given","O is the centre. OP = 13 cm. The green line PA is the tangent. We need its length."],["Join the centre to A","OA is a radius, so OA = 5 cm. A radius always meets the tangent at 90°."],["Spot the right-angled triangle","In triangle OAP the right angle is at A. The side opposite it, OP, is the hypotenuse."],["Use Pythagoras","PA² = OP² − OA² = 169 − 25 = 144, so PA = 12 cm."]],
+ans:"(b) 12 cm",tip:"Avoid this mistake: adding 169 + 25 gives √194, which is option (d). OP is the longest side, so subtract.",tq:"Try it yourself: OP = 17 cm, radius = 8 cm. Find PA in cm.",ta:15},
+{t:"Angle between tangents",q:"PA and PB are tangents to a circle with centre O. If ∠APB = 50°, find ∠OAB.",
+s:[["Draw what is given","The two green lines are the tangents. The angle at P is 50°. We need the angle marked ? at A."],["Look at triangle PAB","Tangents from the same point are equal, so PA = PB and triangle PAB is isosceles."],["Find the two equal angles","∠PAB = ∠PBA = (180° − 50°)/2 = 65°."],["Use the right angle at A","OA ⟂ PA, so ∠OAP = 90°. ∠OAB = 90° − 65° = 25°."]],
+ans:"∠OAB = 25°",tip:"Quick check: ∠OAB is always half of ∠APB.",tq:"Try it yourself: ∠APB = 70°. Find ∠OAB in degrees.",ta:35}];
+function picSvg(i,n){
+ const ln=(a,b,c="var(--ink)",x="")=>`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${c}" stroke-width="3" ${x}/>`,tx=(x,y,t)=>`<text x="${x}" y="${y}" text-anchor="middle">${t}</text>`;
+ const g="#1f8a55",o="#d97706",O=[100,115],r=75,dist=i?r/Math.sin(25*Math.PI/180):r*13/5,P=[O[0]+dist,115],a=Math.acos(r/dist),A=[O[0]+r*Math.cos(a),115-r*Math.sin(a)],B=[A[0],230-A[1]];
+ const u=[(O[0]-A[0])/r,(O[1]-A[1])/r],v=[(P[0]-A[0])/Math.hypot(P[0]-A[0],P[1]-A[1]),(P[1]-A[1])/Math.hypot(P[0]-A[0],P[1]-A[1])];
+ const sq=`<polyline points="${A[0]+11*u[0]},${A[1]+11*u[1]} ${A[0]+11*(u[0]+v[0])},${A[1]+11*(u[1]+v[1])} ${A[0]+11*v[0]},${A[1]+11*v[1]}" fill="none" stroke="var(--ink)" stroke-width="2"/>`;
+ let s=`<circle cx="${O[0]}" cy="115" r="${r}" fill="none" stroke="var(--acc)" stroke-width="3"/>`;
+ if(!i){ if(n>=3)s+=`<polygon points="${O} ${A} ${P}" fill="${g}" opacity=".15"/>`;s+=ln(P,A,g)+ln(O,P,"var(--ink)",n<3?'stroke-dasharray="6 5"':"");if(n>=2)s+=ln(O,A,o)+sq+tx((O[0]+A[0])/2-24,(O[1]+A[1])/2,"5 cm");s+=tx((O[0]+P[0])/2,135,"13 cm")+tx((A[0]+P[0])/2+10,(A[1]+P[1])/2-10,n==4?"12 cm":"?")}
+ else{ if(n==2)s+=`<polygon points="${A} ${P} ${B}" fill="${g}" opacity=".15"/>`;s+=ln(P,A,g)+ln(P,B,g)+ln(A,B,"var(--acc)")+tx(P[0]-38,120,"50°");if(n==1||n==4)s+=ln(O,A,o);if(n==1)s+=tx(A[0]-20,A[1]+28,"?");if(n>=3)s+=tx(A[0]+17,A[1]+31,"65°");if(n==3)s+=tx(B[0]+17,B[1]-22,"65°");if(n==4)s+=sq+tx(A[0]-27,A[1]+28,"25°")+ln(O,B,"var(--mute)",'stroke-dasharray="4 4"');s+=tx(B[0],B[1]+20,"B")}
+ return `<svg viewBox="0 0 360 230" role="img" aria-label="Step ${n} diagram">${s}${tx(O[0]-14,120,"O")}${tx(A[0],A[1]-8,"A")}${tx(P[0]+14,120,"P")}</svg>`;
+}
+function pics(i,n){
+ clearInterval(timer);const p=PIC[i];
+ app.innerHTML=`${BRAND}<button onclick="home()">← Maths home</button><h1>Question ${i+1}: ${p.t}</h1><div class="card"><p>${p.q}</p>${picSvg(i,n)}<h2>Step ${n} of 4: ${p.s[n-1][0]}</h2><p aria-live="polite">${p.s[n-1][1]}</p><div class="seg"><button onclick="pics(${i},${n-1})" ${n>1?"":"disabled"}>← Previous step</button><button class="pri" onclick="pics(${i},${n+1})" ${n<4?"":"disabled"}>Next step →</button></div></div>
+ ${n==4?`<div class="card"><p class="ok">Answer: ${p.ans}</p><p>${p.tip}</p><p><label for="try">${p.tq}</label></p><div class="row"><input type="text" id="try" inputmode="decimal"><button onclick="$('#tr').textContent=+$('#try').value.trim()==${p.ta}?'✓ Correct':'✗ Try again'">Check</button><b id="tr" role="status"></b></div></div>`:""}
+ <button onclick="pics(${1-i},1)">${i?"← Question 1":"Question 2 →"}</button>`;
+ scrollTo(0,0);
+}
+if(location.hash=="#pictures")pics(0,1);else home();
+</script>
+<script>
+const VEA=(()=>{
+ const day=(o=0)=>{const d=new Date(Date.now()+o*864e5);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+ let D={xp:0,streak:0,last:"",day:"",today:{},got:{},rev:{},cont:null};
+ const load=()=>{try{Object.assign(D,JSON.parse(localStorage.getItem("vea1")||"{}"))}catch(e){}if(D.day!=day()){D.day=day();D.today={}}};
+ const save=()=>{try{localStorage.setItem("vea1",JSON.stringify(D))}catch(e){}};
+ load();
+ /* one missed day is forgiven */
+ const streak=()=>D.last&&D.last>=day(-2)?D.streak:0;
+ function toast(t){const e=document.createElement("div");e.className="toast";e.setAttribute("role","status");e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),1900)}
+ function log(course,id,full){
+  load();const k=course+":"+id,was=D.today[k];if(was=="f")return;
+  let xp=0;if(!was)xp=full?10:3;else if(full)xp=7;
+  if(D.last!=day()){D.streak=streak()+1;D.last=day()}
+  if(full){D.got[k]=1;const r=D.rev[k];if(r&&!was){r.box++;if(r.box>2)delete D.rev[k];else r.due=day([0,3,7][r.box])}}
+  else if(!was)D.rev[k]={box:0,due:day(1)};
+  D.today[k]=full?"f":"a";D.xp+=xp;save();if(xp)toast("+"+xp+" points"+(full?" ⭐":""));
+ }
+ const due=c=>Object.keys(D.rev).filter(k=>k.startsWith(c+":")&&D.rev[k].due<=day()).map(k=>+k.split(":")[1]);
+ const daily=(c,n)=>{let h=2166136261;for(const ch of day()+c)h=Math.imul(h^ch.charCodeAt(0),16777619)>>>0;const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;const j=(h>>>16)%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,5)};
+ return {D:()=>D,log,streak,due,daily,toast,cont(href,label){load();D.cont={href,label};save()}};
+})();
+
+const MT=TOPICS;
+const logM=k=>{const q=Q[k],s=state(k);const full=run.mode=="test"?score(q,s)>=q.m:(run.res[k]||0)>=q.m;VEA.log("m",k,full)};
+const touched=k=>run.res[k]!=null||answered(Q[k],state(k));
+{const c=check;check=function(){c();logM(run.list[run.i])}
+ const g=go;go=function(d){const k=run.list[run.i];if(touched(k))logM(k);g(d)}
+ const j=jump;jump=function(n){const k=run.list[run.i];if(touched(k))logM(k);j(n)}
+ const f=finish;finish=function(){if(run&&!run.done)run.list.forEach(k=>{if(touched(k))logM(k)});f()}
+ const st_=start;start=function(t){st_(t);if(t>=0)VEA.cont("maths.html#t"+t,"Maths: "+MT[t])}}
+function openSet(list){if(!list.length){home();VEA.toast("Nothing due today 🎉");return}S.mode="learn";run={t:-1,list,i:0,mode:"learn",res:{},st:{},done:false};ask="";show();scrollTo(0,0)}
+function route(){const h=location.hash;let m;if(h=="#daily")openSet(VEA.daily("m",Q.length));else if(h=="#review")openSet(VEA.due("m"));else if(m=h.match(/^#t(\d)$/)){S.mode="learn";S.only3=false;start(+m[1])}}
+route();addEventListener("hashchange",route);
+
+/* flowing dots on currents, rays and waves */
+new MutationObserver(()=>{document.querySelectorAll('figure svg [stroke="var(--acc2)"],#out svg [stroke="var(--acc2)"]').forEach(e=>{if(/^(line|polyline|path)$/.test(e.tagName))e.classList.add("flow")})}).observe(document.getElementById("app"),{childList:true,subtree:true});
+</script>
+</body>
+</html>

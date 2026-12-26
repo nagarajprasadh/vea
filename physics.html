@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visesh Edu Academy: Class XII Physics Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%2264%22%20height%3D%2264%22%20role%3D%22img%22%20aria-label%3D%22Visesh%20Edu%20Academy%20logo%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2226%22%20fill%3D%22%232e2378%22/%3E%3Cpath%20class%3D%22v%22%20pathLength%3D%221%22%20d%3D%22M18%2030%20L42%2076%20L50%2076%20L50%2062%20L62%2062%20L62%2048%20L74%2048%20L74%2036%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20class%3D%22sp%22%20d%3D%22M77%208%20L80.5%2017.5%20L90%2021%20L80.5%2024.5%20L77%2034%20L73.5%2024.5%20L64%2021%20L73.5%2017.5%20Z%22%20fill%3D%22%23ffb02e%22/%3E%3C/svg%3E">
+<meta name="claude:search" content="Interactive Class XII physics revision with 37 questions: multiple choice, assertion and reason, numericals, derivations and written answers, with diagrams, sliders and timed tests.">
+<style>
+:root{--bg:#f5f4fb;--card:#fff;--ink:#1d1b38;--mute:#605d7c;--line:#dedcee;--acc:#3b2f8f;--on:#fff;--acc2:#d97706;--ok:#17733f;--no:#b3261e;--soft:#eeecfa;--okbg:#e5f5ec;--nobg:#fdecea;--sh:0 2px 10px rgba(40,30,100,.07)}
+@media (prefers-color-scheme:dark){:root{--bg:#121124;--card:#1b1a33;--ink:#ecebf8;--mute:#aaa7c6;--line:#34325a;--acc:#a99cff;--on:#171334;--acc2:#ffb347;--ok:#74d69d;--no:#ff9189;--soft:#27244a;--okbg:#15342a;--nobg:#3d1f26;--sh:none}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:12px 14px 90px}
+h1{font-size:1.5rem;margin:.2em 0;line-height:1.25}h2{font-size:1.05rem;margin:0 0 .6em}
+.brand{display:flex;gap:10px;align-items:center;margin:4px 0 12px}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:800;font-size:1.1rem;border-bottom:4px solid var(--acc2);flex:none}
+.brand b{display:block;line-height:1.2}.brand span{font-size:.82rem;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0;box-shadow:var(--sh)}
+button{font:inherit;min-height:46px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 16px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--acc)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:700}
+button.on{border-color:var(--acc);background:var(--soft);font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+button.opt:disabled{opacity:.9}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin:8px 0}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:8px 0}
+.opt i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--soft);display:grid;place-items:center;flex:none;font-weight:700}
+.opt.on i{background:var(--acc);color:var(--on)}
+.opt.good{border-color:var(--ok);background:var(--okbg)}.opt.bad{border-color:var(--no);background:var(--nobg)}
+.topic{display:flex;gap:8px;margin:8px 0}
+.topic .go{flex:1;display:flex;gap:12px;align-items:center;text-align:left}
+.ico{width:40px;height:40px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-weight:700;color:var(--acc);flex:none}
+.topic small{display:block;color:var(--mute);font-weight:400}
+input[type=text]{font:inherit;width:130px;min-height:46px;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input.name{width:100%}
+input[type=range]{width:100%;height:32px;accent-color:var(--acc)}
+.mute{color:var(--mute);font-size:.9rem}.stars{color:var(--acc2);letter-spacing:2px}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--no);font-weight:600}
+.banner{border-radius:12px;padding:10px 14px;margin:10px 0;font-weight:700}
+.banner.ok{background:var(--okbg)}.banner.no{background:var(--nobg)}
+.q{font-size:1.08rem;margin:6px 0 10px}
+.step{border-left:4px solid var(--acc);padding:8px 12px;margin:8px 0;background:var(--soft);border-radius:0 10px 10px 0}
+table{border-collapse:collapse;width:100%;font-size:.88rem;text-align:center}td,th{border:1px solid var(--line);padding:5px}
+.scroll{overflow-x:auto}
+svg{width:100%;height:auto;max-height:320px;touch-action:none}
+svg text{fill:var(--ink);font-size:13px}
+.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.grid6 div{border:1px solid var(--line);border-radius:6px;text-align:center;font-size:.8rem;padding:7px 0}
+.grid6 div.hit{background:var(--acc);color:var(--on)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc2)}
+.top{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+#clock{font-variant-numeric:tabular-nums;font-size:1.15rem}#clock.low{color:var(--no)}
+.pal{display:flex;gap:6px;overflow-x:auto;padding:4px 2px}
+.pal button{min-height:40px;min-width:40px;padding:0;border-radius:50%;flex:none;font-size:.9rem}
+.pal .done{background:var(--soft);border-color:var(--acc)}.pal .good{background:var(--okbg);border-color:var(--ok)}.pal .bad{background:var(--nobg);border-color:var(--no)}
+.pal .now{outline:3px solid var(--acc2);outline-offset:-1px;font-weight:800}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));z-index:3}
+.nav div{max-width:692px;margin:0 auto;display:grid;grid-template-columns:1fr 2fr;gap:10px}
+.ring{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;margin:6px auto 12px}
+.ring div{width:104px;height:104px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:1.8rem;font-weight:800}
+summary{cursor:pointer;font-weight:600}
+figure{margin:12px 0;text-align:center}figure svg{max-height:240px}
+.sec{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:8px 0}
+select{font:inherit;min-height:46px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:6px;max-width:100%}
+.part{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:6px 0;padding:10px;border:1.5px solid var(--line);border-radius:12px}
+.chk input{width:22px;height:22px;flex:none;accent-color:var(--acc)}
+.row input[type=text]{width:92px}
+.hl{display:inline-block;margin:0 0 10px;color:var(--acc);font-weight:600}
+
+.lg .v{stroke-dasharray:1;animation:draw 1.4s ease both}.lg .sp{transform-origin:77px 21px;animation:tw 2.4s ease-in-out 1.2s infinite}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes tw{50%{transform:scale(1.25) rotate(45deg)}}
+.flow{stroke-dasharray:2 9!important;stroke-linecap:round;stroke-width:4!important;animation:march 1s linear infinite}
+@keyframes march{to{stroke-dashoffset:-22}}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#2e2378;color:#fff;border-radius:30px;padding:10px 20px;font-weight:700;z-index:20;animation:rise 1.8s ease forwards;pointer-events:none;white-space:nowrap}
+@keyframes rise{0%{opacity:0;translate:0 20px}15%,75%{opacity:1;translate:0 0}100%{opacity:0;translate:0 -30px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body.still *{animation-play-state:paused!important}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const CH=["Electric Charges and Fields","Electrostatic Potential and Capacitance","Current Electricity","Moving Charges and Magnetism","Magnetism and Matter","Electromagnetic Induction","Alternating Current","Electromagnetic Waves","Ray Optics","Wave Optics","Dual Nature of Radiation and Matter","Atoms","Nuclei","Semiconductor Electronics"];
+const mc=(o,c,why,m=1)=>({k:"mc",m,o,c,why});
+const num=(label,f)=>({k:"num",label,f,m:f.reduce((a,x)=>a+x.m,0)});
+const F=(label,a,u,m)=>({label,a,u,m});
+const CHOICE=(label,o,a,m)=>({label,o,a,m});
+const order=(label,m,steps)=>({k:"order",label,m,steps});
+const self=(label,pts)=>({k:"self",label,pts,m:pts.reduce((a,x)=>a+x[0],0)});
+const AR=["Both A and R are true, and R is the correct explanation of A.","Both A and R are true, but R is NOT the correct explanation of A.","A is true, but R is false.","A is false, but R is true."];
+const ar=(a,r)=>`<b>Assertion (A):</b> ${a}<br><b>Reason (R):</b> ${r}`;
+const Q=[];
+const add=(c,sec,q,parts,x={})=>Q.push({c,sec,q,parts,m:parts.reduce((a,p)=>a+p.m,0),...x});
+/* Section A */
+add(0,0,"The total electric flux through a closed surface enclosing a charge q is:",[mc(["qε₀","q/ε₀","q/4πε₀","zero"],1,"Gauss's law: Φ = q(enclosed)/ε₀.")],{h:"Think of Gauss's law."});
+add(1,0,"When the space between the plates of a parallel-plate capacitor is completely filled with a dielectric of constant K, its capacitance:",[mc(["becomes K times","becomes 1/K times","remains the same","becomes K² times"],0,"C = Kε₀A/d.")],{h:"Write C for a parallel-plate capacitor with a dielectric."});
+add(2,0,"The resistivity of a metallic wire depends on:",[mc(["its length","its area of cross-section","its material and temperature","its shape"],2,"Resistivity is a property of the material, not of the wire's dimensions.")],{h:"Resistance and resistivity are different things."});
+add(3,0,"A charged particle moves parallel to a uniform magnetic field. The magnetic force on it is:",[mc(["maximum","zero","qvB","along the field"],1,"F = qvB sin θ and θ = 0°.")],{h:"F = qvB sin θ."});
+add(4,0,"Which of the following is diamagnetic?",[mc(["Iron","Aluminium","Bismuth","Nickel"],2,"Iron and nickel are ferromagnetic; aluminium is paramagnetic.")],{h:"Rule out the ferromagnetic ones first."});
+add(5,0,"Lenz's law is a consequence of the law of conservation of:",[mc(["charge","momentum","energy","mass"],2,"The induced current opposes the change, so work must be done to produce it.")],{h:"Why must work be done to push a magnet into a coil?"});
+add(6,0,"In a purely inductive AC circuit, the current:",[mc(["leads the voltage by π/2","lags the voltage by π/2","is in phase with the voltage","lags the voltage by π"],1,"An inductor makes the current lag by π/2.")],{h:"An inductor opposes a change in current."});
+add(7,0,"The electromagnetic waves used in a TV remote control are:",[mc(["microwaves","ultraviolet rays","infrared rays","X-rays"],2,"TV remotes use infrared.")],{h:"They sit just beyond red light."});
+add(8,0,"The power of a convex lens of focal length 25 cm is:",[mc(["+0.25 D","+4 D","−4 D","+25 D"],1,"P = 1/f with f in metres = 1/0.25 = +4 D.")],{h:"Convert f to metres."});
+add(10,0,"In the photoelectric effect, the stopping potential depends on the:",[mc(["intensity of incident light","frequency of incident light","area of the metal plate","time of exposure"],1,"eV₀ = hν − φ₀. Intensity changes only the photocurrent.")],{h:"Einstein's photoelectric equation."});
+add(11,0,"According to Bohr's model, the radius of the nth orbit of the hydrogen atom is proportional to:",[mc(["n","1/n","n²","1/n²"],2,"rₙ = n²h²ε₀/(πme²), so rₙ ∝ n².")],{h:"How does the Bohr radius grow from n = 1 to n = 2?"});
+add(13,0,"Pure silicon becomes an n-type semiconductor when doped with:",[mc(["Boron","Aluminium","Arsenic","Indium"],2,"A pentavalent impurity donates a free electron.")],{h:"n-type needs a pentavalent atom."});
+add(0,0,ar("The electric field inside a conductor in electrostatic equilibrium is zero.","In electrostatic equilibrium, the excess charge on a conductor resides on its outer surface."),[mc(AR,1,"Both are true. The field is zero because free charges rearrange until no force acts on them inside. R is a separate consequence, not the explanation.")],{h:"Ask whether R is the cause of A or another result."});
+add(10,0,ar("Photoelectric emission is an instantaneous process.","A photon transfers its entire energy to a single electron in one collision."),[mc(AR,0,"The one-photon, one-electron interaction explains why there is no time lag.")],{h:"Why is there no waiting time to collect energy?"});
+add(8,0,ar("A convex mirror always forms a virtual image of a real object.","According to the Cartesian sign convention, the focal length of a convex mirror is negative."),[mc(AR,2,"A is true. R is false: the focal length of a convex mirror is positive.")],{h:"Where is the focus of a convex mirror, measured from the pole?"});
+add(13,0,ar("The resistance of an intrinsic semiconductor increases with rise in temperature.","The number of charge carriers in a semiconductor increases with temperature."),[mc(AR,3,"Resistance decreases with temperature because more carriers are produced. R is true.")],{h:"More carriers means what for resistance?"});
+/* Section B */
+add(0,1,"Define electric flux. A point charge q is placed at the centre of a cube. What is the electric flux through (i) the whole cube (ii) one face of the cube?",[self("Write the definition and both results on paper.",[[1,"Electric flux is the number of electric field lines crossing a surface: Φ = ∮E·dS (SI unit N m² C⁻¹)"],[.5,"Whole cube: Φ = q/ε₀"],[.5,"By symmetry, one face: Φ = q/(6ε₀)"]])],{h:"Use Gauss's law, then symmetry."});
+add(2,1,"A cell of emf 12 V and internal resistance 0.5 Ω is connected to an external resistance of 5.5 Ω. Find (i) the current (ii) the terminal voltage.",[num("",[F("Current",2,"A",1),F("Terminal voltage",11,"V",1)])],{h:"I = E/(R + r), then V = E − Ir.",sol:["I = E/(R + r) = 12/(5.5 + 0.5) = 2 A","V = E − Ir = 12 − 2 × 0.5 = 11 V"],dg:"cell"});
+add(3,1,"A galvanometer of resistance 12 Ω shows full-scale deflection for a current of 3 mA. How will you convert it into a voltmeter of range 0–18 V?",[num("Connect a resistance R in series. Find R.",[F("Series resistance R",5988,"Ω",2)])],{h:"Ig(G + R) = V.",sol:["Connect a high resistance R in series with the galvanometer","Ig(G + R) = V, so R = V/Ig − G","R = 18/(3 × 10⁻³) − 12 = 6000 − 12","R = 5988 Ω in series"],dg:"volt"});
+add(7,1,"What is displacement current? Write its expression. Why is it needed?",[self("Answer on paper.",[[1,"It is the current that arises from a changing electric field (changing electric flux), for example between the plates of a charging capacitor"],[.5,"i<sub>d</sub> = ε₀ dΦ<sub>E</sub>/dt"],[.5,"It makes Ampere's circuital law consistent (continuity of current) where the conduction current is zero"]])],{h:"Think of the gap inside a charging capacitor."});
+add(9,1,"In Young's double-slit experiment, the slits are 0.28 mm apart and the screen is 1.4 m away. The distance between the central bright fringe and the fourth bright fringe is 1.2 cm. Find the wavelength.",[num("",[F("Wavelength",600,"nm",2)])],{h:"yₙ = nλD/d with n = 4.",sol:["yₙ = nλD/d","λ = yₙd/(nD) = (1.2 × 10⁻² × 0.28 × 10⁻³)/(4 × 1.4)","λ = 6.0 × 10⁻⁷ m = 600 nm"],dg:"ydse"});
+add(12,1,"The mass defect of a helium nucleus (⁴₂He) is 0.0304 u. Calculate its binding energy and binding energy per nucleon. (1 u = 931.5 MeV/c²)",[num("",[F("Binding energy",28.32,"MeV",1),F("Per nucleon",7.08,"MeV",1)])],{h:"Multiply Δm by 931.5, then divide by A = 4.",sol:["Binding energy = 0.0304 × 931.5 = 28.3 MeV","A = 4","Per nucleon = 28.32/4 = 7.08 MeV"],note:"The booklet prints ≈ 7.07 MeV. 28.32 ÷ 4 rounds to 7.08 MeV. Both are accepted here."});
+add(13,1,"Explain the formation of the depletion region and the barrier potential in a p-n junction.",[self("Write your explanation and draw the junction on paper.",[[.5,"Electrons diffuse from n to p and holes from p to n because of the concentration difference"],[.5,"Immobile positive ions are left on the n-side and negative ions on the p-side: this carrier-free region is the depletion region"],[.5,"The ions set up an electric field from n to p, causing a drift current that opposes diffusion"],[.5,"The potential difference across the junction is the barrier potential (about 0.7 V for Si, 0.3 V for Ge); at equilibrium diffusion current = drift current"]])],{h:"Start with diffusion.",dg:"pn",after:1});
+/* Section C */
+add(1,2,"Derive an expression for the energy stored in a charged capacitor. Express it in three forms.",[order("Arrange the derivation.",3,["With charge q on the capacitor, the potential across it is V′ = q/C","Work done to bring a further charge dq: dW = V′ dq = (q/C) dq","Total work from 0 to Q: W = ∫(q/C) dq = Q²/2C","This is stored as energy: U = Q²/2C = ½CV² = ½QV"])],{h:"Charge it a little at a time.",dg:"cap"});
+add(2,2,"Using Kirchhoff's rules, obtain the balance condition of a Wheatstone bridge.",[order("Arrange the derivation.",3,["Arms AB = P, BC = Q, AD = R, DC = S; galvanometer between B and D; cell between A and C","At balance Ig = 0, so I₁ flows through P and Q and I₂ through R and S","Loop ABDA gives I₁P = I₂R and loop BCDB gives I₁Q = I₂S","Dividing the two equations: P/Q = R/S"])],{h:"At balance no current passes through G.",dg:"wheat"});
+add(3,2,"Using the Biot–Savart law, derive the magnetic field at the centre of a circular coil of radius R carrying current I.",[order("Arrange the derivation.",3,["Biot–Savart law: dB = (μ₀/4π) I dl sin θ / r²","For every element, r = R and θ = 90°, so dB = μ₀I dl/(4πR²)","All elements give fields in the same direction, so they add","B = (μ₀I/4πR²) ∮dl = (μ₀I/4πR²) × 2πR","B = μ₀I/2R (for N turns, μ₀NI/2R)"])],{h:"What is the angle between dl and the radius?",dg:"loop"});
+add(5,2,"A metal rod of length l slides with velocity v on two parallel conducting rails, perpendicular to a uniform magnetic field B. Derive the emf induced across its ends.",[order("Arrange the derivation.",3,["With the rod at distance x from the closed end, the loop area is lx","Magnetic flux Φ = Blx","Induced emf ε = −dΦ/dt = −Bl dx/dt","Since |dx/dt| = v, the magnitude is ε = Blv"])],{h:"Find the flux through the loop first.",dg:"rod"});
+add(8,2,"An object is placed 30 cm in front of a convex lens of focal length 20 cm. Find (i) the image position (ii) the magnification (iii) the power. State the nature of the image.",[num("Use the Cartesian sign convention.",[F("Image distance v",60,"cm",1),F("Magnification m",-2,"",1),F("Power",5,"D",.5),CHOICE("Nature",["Real, inverted, magnified","Virtual, erect, magnified","Real, inverted, diminished","Virtual, erect, diminished"],0,.5)])],{h:"u = −30 cm, f = +20 cm.",sol:["1/v − 1/u = 1/f, so 1/v = 1/20 − 1/30 = 1/60 and v = +60 cm","m = v/u = 60/(−30) = −2","P = 1/0.20 = +5 D","Real, inverted and magnified (twice the size)"],dg:"lens",after:1});
+add(10,2,"Light of frequency 7.21 × 10¹⁴ Hz falls on a metal of threshold frequency 5.60 × 10¹⁴ Hz. Calculate the maximum speed of the photoelectrons. (h = 6.63 × 10⁻³⁴ J s, mₑ = 9.1 × 10⁻³¹ kg)",[num("Give the speed as a multiple of 10⁵.",[F("Speed (× 10⁵)",4.84,"m/s",3)])],{h:"Kmax = h(ν − ν₀) = ½mv².",sol:["Kmax = h(ν − ν₀)","= 6.63 × 10⁻³⁴ × 1.61 × 10¹⁴ = 1.067 × 10⁻¹⁹ J","v = √(2Kmax/m) = √(2.345 × 10¹¹)","v ≈ 4.84 × 10⁵ m/s"]});
+add(11,2,"Eₙ = −13.6/n² eV for hydrogen. Find the wavelength of the photon emitted when the electron jumps from n = 3 to n = 2 and name the series. (hc = 1240 eV nm)",[num("",[F("E₃",-1.51,"eV",.5),F("E₂",-3.4,"eV",.5),F("ΔE",1.89,"eV",1),F("Wavelength",656,"nm",.5),CHOICE("Series",["Lyman","Balmer","Paschen","Brackett"],1,.5)])],{h:"ΔE = E₃ − E₂, then λ = hc/ΔE.",sol:["E₃ = −1.51 eV and E₂ = −3.40 eV","ΔE = 13.6 × (1/4 − 1/9) = 1.89 eV","λ = 1240/1.89 ≈ 656 nm","Balmer series (visible, H-alpha red line)"]});
+/* Section D */
+add(13,3,"<i>Most gadgets need DC but household supply is AC. A p-n junction diode allows current mainly in one direction. Using two diodes with a centre-tapped transformer, both halves of the AC cycle can be used.</i>",[self("(i) What is rectification?",[[1,"Conversion of alternating current (voltage) into direct (unidirectional) current"]]),num("(ii) Input frequency is 50 Hz. Find the ripple frequency of the full-wave output.",[F("Ripple frequency",100,"Hz",1)]),self("(iii) Explain the working of a full-wave rectifier.",[[.5,"Ends of the centre-tapped secondary go to diodes D1 and D2; the load is between their common output and the centre tap"],[.5,"Positive half cycle: D1 is forward-biased and conducts, D2 is reverse-biased"],[.5,"Negative half cycle: D2 conducts and D1 does not"],[.5,"In both halves current flows through the load in the same direction, giving pulsating DC"]])],{h:"Two pulses come out for each input cycle.",dg:"rect",after:1});
+add(6,3,"<i>A radio is tuned by adjusting a capacitor in a series LCR circuit. When the natural frequency equals the signal frequency, the current is maximum: this is resonance.</i>",[self("(i) Write the condition for resonance.",[[1,"X<sub>L</sub> = X<sub>C</sub>, that is ωL = 1/ωC, so ω₀ = 1/√(LC)"]]),self("(ii) What is the impedance at resonance?",[[1,"Z = √[R² + (X<sub>L</sub> − X<sub>C</sub>)²] = R, the minimum"]]),num("(iii) L = 0.5 H and C = 20 μF. Find ω₀ and f₀.",[F("ω₀",316.2,"rad/s",1),F("f₀",50.3,"Hz",1)])],{h:"ω₀ = 1/√(LC), f₀ = ω₀/2π.",sol:["ω₀ = 1/√(0.5 × 20 × 10⁻⁶) = 316.2 rad/s","f₀ = ω₀/2π ≈ 50.3 Hz"]});
+add(8,3,"<i>Optical fibres carry data as light pulses with very little loss. Light is trapped by repeated total internal reflection at the core–cladding boundary.</i>",[self("(i) State the two conditions for total internal reflection.",[[.5,"Light must travel from a denser to a rarer medium"],[.5,"The angle of incidence must be greater than the critical angle"]]),num("(ii) Find the critical angle for glass–air. Refractive index of glass is 1.5.",[F("Critical angle",41.8,"degrees",1)]),self("(iii) Explain how light travels through an optical fibre and give one use.",[[1.5,"The core has a higher refractive index than the cladding, so light hitting the boundary above the critical angle is totally internally reflected again and again, even when the fibre bends"],[.5,"Use: telecommunication or internet data, or endoscopy"]])],{h:"sin C = 1/n.",sol:["sin C = 1/1.5 = 0.667","C ≈ 41.8°"],dg:"fibre",after:1});
+/* Section E */
+add(0,4,"Gauss's law and the field of a long charged wire.",[self("(a) State Gauss's law in electrostatics.",[[1,"The total flux through a closed surface is 1/ε₀ times the net charge enclosed: ∮E·dS = q(enc)/ε₀"]]),order("(b) Derive the field due to an infinitely long wire of linear charge density λ.",3,["Take a cylindrical Gaussian surface of radius r and length l, coaxial with the wire","By symmetry E is radial, so the flux through the flat ends is zero","Flux through the curved surface is E × 2πrl and the charge enclosed is λl","Gauss's law: E × 2πrl = λl/ε₀","E = λ/(2πε₀r), radially outward for λ > 0"]),self("(c) Why is the field inside a uniformly charged thin spherical shell zero?",[[1,"A Gaussian sphere inside encloses no charge; by symmetry E × 4πr² = 0, so E = 0"]])],{h:"Choose a surface that matches the symmetry.",dg:"gauss"});
+add(1,4,"Parallel-plate capacitor and capacitors in series.",[order("(a) Derive the capacitance of a parallel-plate capacitor (area A, separation d, air).",2,["Charge on the plates is ±Q, so surface charge density σ = Q/A","Field between the plates E = σ/ε₀ = Q/(Aε₀)","Potential difference V = Ed = Qd/(Aε₀)","C = Q/V = ε₀A/d"]),num("(b) 2 μF, 3 μF and 6 μF are in series across 12 V.",[F("Equivalent C",1,"μF",1),F("Charge on each",12,"μC",1),F("V across 2 μF",6,"V",1/3),F("V across 3 μF",4,"V",1/3),F("V across 6 μF",2,"V",1/3)])],{h:"In series each capacitor carries the same charge.",sol:["1/C = 1/2 + 1/3 + 1/6 = 1, so C = 1 μF","Q = CV = 12 μC on each","V = Q/C: 6 V, 4 V and 2 V"],dg:"cap"});
+add(3,4,"Force between parallel current-carrying conductors.",[order("(a) Derive the force per unit length between two long parallel wires and show like currents attract.",3,["Field due to wire 1 at wire 2: B₁ = μ₀I₁/(2πd), perpendicular to wire 2","Force on length L of wire 2: F = I₂LB₁","Force per unit length: f = μ₀I₁I₂/(2πd)","By Fleming's left-hand rule, for like currents each force points to the other wire, so they attract"]),self("(b) Use this to define one ampere.",[[1,"The current which, flowing in each of two infinitely long parallel wires 1 m apart in vacuum, produces 2 × 10⁻⁷ N per metre on each"]]),num("(c) Wires 10 cm apart carry 5 A and 2 A. μ₀/2π = 2 × 10⁻⁷. Find f as a multiple of 10⁻⁵.",[F("f (× 10⁻⁵)",2,"N/m",1)])],{h:"Find the field of one wire at the other.",sol:["f = 2 × 10⁻⁷ × 5 × 2/0.1 = 2 × 10⁻⁵ N/m"],dg:"wires",note:"(b) is the classical definition used in exam answers. Since 2019 the SI defines the ampere by fixing the value of the elementary charge."});
+add(6,4,"Transformer.",[self("(a) State the principle of a transformer.",[[1,"Mutual induction: a changing current in the primary induces an emf in the secondary"]]),order("(b) Show that Vs/Vp = Ns/Np for an ideal transformer.",2,["The same flux φ links each turn of both coils (no leakage)","εp = −Np dφ/dt and εs = −Ns dφ/dt","For an ideal transformer Vp = εp and Vs = εs","Dividing: Vs/Vp = Ns/Np"]),self("(c) Name two energy losses and how each is reduced. Tick up to two.",[[.5,"First loss with its remedy"],[.5,"Second loss with its remedy"]]),num("(d) It converts 220 V to 11 V with 2000 primary turns. Find the secondary turns.",[F("Secondary turns",100,"",1)])],{h:"Ns/Np = Vs/Vp.",sol:["Losses: eddy currents (laminated core), copper loss (thick wires), hysteresis (soft-iron core), flux leakage (wind coils one over the other)","Ns = 2000 × 11/220 = 100 turns"],dg:"trans"});
+/* diagrams drawn for this app: the booklet has none */
+const L=(x1,y1,x2,y2,c="var(--ink)",x="")=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="2" ${x}/>`;
+const T=(x,y,t,a="middle")=>`<text x="${x}" y="${y}" text-anchor="${a}">${t}</text>`;
+const R=(x,y,w,h,f="var(--card)",s="var(--ink)")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" stroke="${s}" stroke-width="2"/>`;
+const C=(x,y,r,f="none",s="var(--ink)")=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="2"/>`;
+const PL=(p,c="var(--ink)",f="none",x="")=>`<polyline points="${p}" fill="${f}" stroke="${c}" stroke-width="2" ${x}/>`;
+const head=(x,y,dx,dy,c="var(--ink)")=>{const n=Math.hypot(dx,dy),u=dx/n,v=dy/n;return `<polygon points="${x},${y} ${x-9*u+5*v},${y-9*v-5*u} ${x-9*u-5*v},${y-9*v+5*u}" fill="${c}"/>`};
+const AR2=(x1,y1,x2,y2,c="var(--ink)")=>L(x1,y1,x2,y2,c)+head(x2,y2,x2-x1,y2-y1,c);
+const cellV=(x,y)=>R(x-9,y-9,18,18,"var(--card)","none")+L(x-4,y-12,x-4,y+12)+L(x+4,y-6,x+4,y+6);
+const diode=(x,y)=>`<polygon points="${x-9},${y-9} ${x-9},${y+9} ${x+7},${y}" fill="var(--acc)"/>`+L(x+8,y-10,x+8,y+10);
+const svg=(b,t)=>`<figure><svg viewBox="0 0 360 220" role="img" aria-label="${t}">${b}</svg><figcaption class="mute">${t}</figcaption></figure>`;
+const DG={
+cell:()=>svg(PL("60,50 300,50 300,170 60,170 60,50")+PL("146,170 60,170 60,50 300,50 300,170 154,170","var(--acc2)","none",'class="flow"')+cellV(150,170)+R(195,160,40,20)+T(150,200,"E = 12 V")+T(215,200,"r = 0.5 Ω")+R(150,40,60,20)+T(180,28,"R = 5.5 Ω")+AR2(80,50,120,50,"var(--acc2)")+T(100,72,"I"),"Cell with internal resistance"),
+volt:()=>svg(L(30,110,100,110)+C(125,110,25)+T(125,116,"G")+L(150,110,210,110)+R(210,100,70,20)+L(280,110,330,110)+C(30,110,3,"var(--ink)")+C(330,110,3,"var(--ink)")+T(125,160,"12 Ω")+T(245,90,"R")+T(180,195,"0 to 18 V between the terminals"),"Galvanometer with series resistance"),
+ydse:()=>svg(L(90,30,90,88)+L(90,98,90,122)+L(90,132,90,190)+L(310,20,310,200)+L(90,93,310,60,"var(--acc)")+L(90,127,310,60,"var(--acc)")+L(90,110,310,110,"var(--mute)",'stroke-dasharray="5 4"')+T(60,97,"S₁")+T(60,137,"S₂")+T(75,116,"d")+T(200,205,"D")+T(325,64,"P","start")+T(325,114,"O","start")+T(332,90,"y","start"),"Double-slit geometry"),
+pn:()=>svg(R(30,60,150,90,"var(--nobg)")+R(180,60,150,90,"var(--okbg)")+R(135,60,90,90,"var(--soft)")+[150,165].map(x=>[80,105,130].map(y=>T(x,y+5,"⊖")).join("")).join("")+[195,210].map(x=>[80,105,130].map(y=>T(x,y+5,"⊕")).join("")).join("")+T(75,110,"p-type")+T(285,110,"n-type")+AR2(215,40,145,40,"var(--acc2)")+T(180,30,"E (n to p)")+T(180,175,"depletion region"),"p-n junction"),
+cap:()=>svg(R(90,70,180,10,"var(--acc)")+R(90,140,180,10,"var(--acc2)")+[120,160,200,240].map(x=>AR2(x,84,x,136,"var(--mute)")).join("")+T(180,58,"+Q  (area A)")+T(180,172,"−Q")+T(300,115,"d")+L(285,80,285,140)+T(70,115,"E"),"Parallel-plate capacitor"),
+wheat:()=>svg(PL("60,110 180,30 300,110 180,190 60,110")+L(180,30,180,190)+C(180,110,16,"var(--card)")+T(180,116,"G")+PL("60,110 25,110 25,212 335,212 335,110 300,110")+cellV(180,212)+T(108,62,"P")+T(252,62,"Q")+T(108,172,"R")+T(252,172,"S")+T(46,103,"A")+T(180,20,"B")+T(316,103,"C")+T(196,202,"D"),"Wheatstone bridge"),
+loop:()=>svg(C(180,110,80,"none","var(--acc)")+C(180,110,4,"var(--ink)")+L(180,110,237,53,"var(--mute)")+AR2(237,53,208,35,"var(--acc2)")+T(222,30,"dl")+T(198,86,"R")+T(180,135,"O")+head(100,110,0,1,"var(--acc)")+T(180,208,"current anticlockwise: B at O points out of the page"),"Circular coil"),
+rod:()=>svg(PL("310,50 60,50 60,170 310,170")+R(200,38,10,144,"var(--acc)")+AR2(214,110,270,110,"var(--acc2)")+T(252,100,"v")+[95,140,175,285].map(x=>[80,140].map(y=>T(x,y,"×")).join("")).join("")+T(130,200,"x")+AR2(125,188,62,188,"var(--mute)")+AR2(135,188,200,188,"var(--mute)")+T(42,115,"l")+T(180,25,"B into the page (×)"),"Rod sliding on rails"),
+lens:()=>{const o=170,k=2.6,X=v=>o+v*k,y=110,h=28;return svg(L(10,y,350,y,"var(--mute)")+`<ellipse cx="${o}" cy="${y}" rx="9" ry="90" fill="var(--soft)" stroke="var(--acc)"/>`+AR2(X(-30),y,X(-30),y-h)+AR2(X(60),y,X(60),y+2*h)+L(X(-30),y-h,o,y-h,"var(--acc2)")+L(o,y-h,X(60),y+2*h,"var(--acc2)")+L(X(-30),y-h,X(60),y+2*h,"var(--acc2)")+C(X(-20),y,3,"var(--ink)")+C(X(20),y,3,"var(--ink)")+T(X(-20),y+18,"F")+T(X(20),y-8,"F′")+T(X(-30),y+18,"object")+T(X(60)-6,y+2*h+16,"image"),"Ray diagram to scale: u = −30 cm, v = +60 cm")},
+rect:()=>svg(PL("70,45 70,65")+[0,1,2,3,4,5,6].map(i=>`<path d="M70,${45+i*20} a10,10 0 0 1 0,20" fill="none" stroke="var(--ink)" stroke-width="2"/>`).join("")+L(70,45,150,45)+diode(158,45)+L(166,45,240,45)+L(70,185,150,185)+diode(158,185)+L(166,185,240,185)+L(240,45,240,185)+L(70,115,190,115)+PL("240,115 300,115 300,135")+`<path d="M190,176 a9,9 0 0 1 0,18" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/>`+R(290,135,20,40)+PL("300,175 300,205 190,205 190,194")+L(190,176,190,115)+T(158,30,"D1")+T(158,170,"D2")+T(325,160,"R","start")+T(130,108,"centre tap")+T(40,120,"AC")+AR2(262,100,290,100,"var(--acc2)")+T(276,90,"I"),"Full-wave rectifier with centre tap"),
+fibre:()=>svg(R(20,60,320,100,"var(--soft)")+R(20,85,320,50,"var(--card)")+PL("20,110 60,85 120,135 180,85 240,135 300,85 340,110","var(--acc2)")+T(180,78,"cladding (lower n)")+T(180,155,"cladding")+T(180,185,"core (higher n): total internal reflection"),"Optical fibre"),
+gauss:()=>svg(L(20,110,340,110,"var(--acc2)",'stroke-width="4"')+`<path d="M90,60 H270 M90,160 H270" stroke="var(--acc)" stroke-width="2" fill="none"/><ellipse cx="90" cy="110" rx="18" ry="50" fill="none" stroke="var(--acc)"/><ellipse cx="270" cy="110" rx="18" ry="50" fill="none" stroke="var(--acc)"/>`+AR2(150,110,150,22)+AR2(210,110,210,198)+T(164,30,"E","start")+L(180,110,180,62,"var(--mute)",'stroke-dasharray="4 3"')+T(190,90,"r","start")+T(180,208,"l = length of cylinder","end")+T(335,100,"λ"),"Cylindrical Gaussian surface"),
+wires:()=>svg(AR2(110,200,110,20,"var(--acc)")+AR2(250,200,250,20,"var(--acc)")+T(92,40,"I₁")+T(268,40,"I₂")+AR2(250,110,200,110,"var(--acc2)")+T(222,100,"F")+AR2(110,150,160,150,"var(--acc2)")+T(138,140,"F")+[60,110,170].map(y=>T(295,y,"⊗ B₁","start")).join("")+T(180,214,"d")+L(110,200,250,200,"var(--mute)",'stroke-dasharray="4 3"'),"Like currents attract"),
+trans:()=>svg(R(90,40,180,140,"var(--soft)")+R(135,75,90,70,"var(--card)")+[0,1,2,3,4].map(i=>L(84,65+i*20,141,75+i*20,"var(--acc)")).join("")+[0,1,2].map(i=>L(219,80+i*22,276,90+i*22,"var(--acc2)")).join("")+PL("84,65 30,65")+PL("141,155 30,155")+PL("219,80 330,80")+PL("276,134 330,134")+T(45,115,"Vp, Np")+T(318,112,"Vs, Ns")+T(180,200,"laminated soft-iron core"),"Step-down transformer")
+};
+"use strict";
+const $=s=>document.querySelector(s),app=$("#app");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SEC=[["A","MCQ and Assertion-Reason"],["B","2-mark answers"],["C","3-mark answers"],["D","Case-based"],["E","Long answers"]];
+const UNITS=["A","V","Ω","W","J","eV","MeV","Hz","rad/s","nm","m","cm","D","μF","μC","m/s","N/m","degrees"];
+const marks=a=>a.reduce((s,k)=>s+Q[k].m,0),r1=x=>Math.round(x*100)/100,fm=x=>String(r1(x));
+const BRAND=`<div class="brand"><svg class="lg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="46" height="46" role="img" aria-label="Visesh Edu Academy logo"><rect width="100" height="100" rx="26" fill="#2e2378"/><path class="v" pathLength="1" d="M18 30 L42 76 L50 76 L50 62 L62 62 L62 48 L74 48 L74 36" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path class="sp" d="M77 8 L80.5 17.5 L90 21 L80.5 24.5 L77 34 L73.5 24.5 L64 21 L73.5 17.5 Z" fill="#ffb02e"/></svg><div><b>Visesh Edu Academy</b><span>Adhyapana School, CBSE · Class XII Physics</span></div></div><a class="hl" href="index.html">⌂ All courses</a>`;
+let S={name:"",mode:"learn",ch:-1,scope:-1},run=null,timer=null,ask="",best={};
+try{best=JSON.parse(localStorage.getItem("veaPhysBest")||"{}")}catch(e){}
+const pool=(sec,ch)=>Q.map((q,i)=>i).filter(i=>(sec<0||Q[i].sec==sec)&&(ch<0||Q[i].c==ch));
+const mins=a=>Math.ceil(marks(a)*1.5);
+function set(k,v){S[k]=v;home()}
+function home(){
+ clearInterval(timer);run=null;ask="";
+ const test=S.mode=="test",ch=test?-1:S.ch;
+ const b=(on,t,f)=>`<button class="${on?"on":""}" aria-pressed="${on}" onclick="${f}">${t}</button>`;
+ const card=(i,l,t)=>{const a=pool(i,ch);return `<button class="sec" ${a.length?"":"disabled"} onclick="start(${i})"><span class="ico" aria-hidden="true">${l}</span><span><b>${t}</b><br><span class="mute">${a.length} question${a.length==1?"":"s"} · ${marks(a)} marks${test?" · "+mins(a)+" min":""}${best[i]!=null&&ch<0?" · best "+best[i]+"%":""}</span></span></button>`};
+ app.innerHTML=`${BRAND}<h1>Physics: 37 Board Favourites</h1><p class="mute">Guided by Mrs. Dhana Lakshmi · Assisted by Mrs. K. Vinodha<br>No Luck! All Skill.</p>
+ <div class="card"><h2><label for="who">Your name (optional)</label></h2><input type="text" id="who" class="name" value="${esc(S.name)}" oninput="S.name=this.value"></div>
+ <div class="card"><h2>Mode</h2><div class="seg">${b(!test,"📘 Learn","set('mode','learn')")}${b(test,"⏱ Timed test","set('mode','test')")}</div>
+ <p class="mute">${test?"1.5 minutes per mark. Written answers are self-marked after you submit.":"Hints, checking, diagrams and step-marked answers."}</p>
+ ${test?"":`<label for="ch">Chapter</label><br><select id="ch" style="width:100%" onchange="set('ch',+this.value)"><option value="-1">All 14 chapters</option>${CH.map((c,i)=>`<option value="${i}" ${S.ch==i?"selected":""}>${c}</option>`).join("")}</select>`}</div>
+ <div class="card"><h2>${test?"Choose a test":"Choose a section"}</h2>${card(-1,"★",test?"Full paper":"All sections")}${SEC.map((s,i)=>card(i,s[0],"Section "+s[0]+": "+s[1])).join("")}</div>
+ <div class="card"><h2>Explore the ideas</h2><div class="row">${LABS.map((l,i)=>`<button onclick="lab(${i})">${l[0]}</button>`).join("")}</div></div>
+ <p class="mute">Practice material, AI-generated. Not affiliated with or endorsed by CBSE.</p>`;
+ scrollTo(0,0);
+}
+function start(sec){
+ const list=pool(sec,S.mode=="test"?-1:S.ch);
+ run={sec,list,i:0,mode:S.mode,st:{},done:false,full:S.mode=="test"||S.ch<0,end:Date.now()+mins(list)*60000};
+ clearInterval(timer);if(run.mode=="test")timer=setInterval(tick,500);
+ show();scrollTo(0,0);
+}
+const left=()=>{const s=Math.max(0,Math.ceil((run.end-Date.now())/1000)),h=Math.floor(s/3600);return (h?h+":"+String(Math.floor(s/60)%60).padStart(2,"0"):Math.floor(s/60))+":"+String(s%60).padStart(2,"0")};
+function tick(){if(!run||run.done)return;const e=$("#clock");if(e){e.textContent=left();e.classList.toggle("low",run.end-Date.now()<300000)}if(Date.now()>=run.end)endTest()}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}if(a.every((x,i)=>x==i))a.push(a.shift());return a}
+function st(k){return run.st[k]||(run.st[k]={p:Q[k].parts.map(p=>({mc:null,v:[],u:[],seq:[],mix:p.k=="order"?shuffle(p.steps.length):null,tick:[],open:false})),checked:false,steps:0,hint:false,peek:false})}
+function toNum(s){s=String(s||"").replace(/−/g,"-").replace(/,/g,"").trim();return /^-?\d*\.?\d+([eE]-?\d+)?$/.test(s)?+s:NaN}
+const okVal=(f,v)=>f.o?v!==""&&v!=null&&+v==f.a:Math.abs(toNum(v)-f.a)<=Math.max(.006,Math.abs(f.a)*.004)+(f.a==7.08?.006:0);
+const okField=(f,s,j)=>okVal(f,s.v[j])&&(f.o||!f.u||s.u[j]==f.u);
+function partScore(p,s){
+ if(p.k=="mc")return s.mc==p.c?p.m:0;
+ if(p.k=="order")return s.seq.length==p.steps.length&&s.seq.every((x,i)=>x==i)?p.m:0;
+ if(p.k=="num")return p.f.reduce((a,f,j)=>a+(okField(f,s,j)?f.m:0),0);
+ return p.pts.reduce((a,x,j)=>a+(s.tick[j]?x[0]:0),0);
+}
+/* learn mode: opening the solution before checking forfeits auto-marked parts */
+const score=k=>{const q=Q[k],s=st(k);return r1(q.parts.reduce((a,p,i)=>a+(p.k!="self"&&run.mode=="learn"&&(!s.checked||s.peek)?0:partScore(p,s.p[i])),0))};
+const answered=k=>st(k).p.some(s=>s.mc!=null||s.seq.length||s.v.some(x=>String(x??"").trim())||s.tick.some(Boolean));
+const hasAuto=q=>q.parts.some(p=>p.k!="self");
+const selfList=(p,s,k,i)=>p.pts.map((x,j)=>`<label class="chk"><input type="checkbox" ${s.tick[j]?"checked":""} onchange="tickit(${k},${i},${j},this.checked)"><span>${x[1]} <b>(${fm(x[0])})</b></span></label>`).join("");
+function tickit(k,i,j,v){st(k).p[i].tick[j]=v}
+function partHTML(q,k,p,s,i){
+ const learn=run.mode=="learn",st_=st(k),done=learn&&st_.checked;
+ let h=q.parts.length>1||p.label?`<div class="part"><p><b>${p.label||""}</b> <span class="mute">${fm(p.m)} mark${p.m==1?"":"s"}</span></p>`:"<div>";
+ if(p.k=="mc"){h+=p.o.map((o,j)=>`<button class="opt ${s.mc==j?(done?(j==p.c?"good":"bad"):"on"):""}" aria-pressed="${s.mc==j}" ${done?"disabled":""} onclick="pick(${i},${j})"><i>${"ABCD"[j]}</i>${o}</button>`).join("");if(done)h+=`<div class="step">${s.mc==p.c?"":"Correct answer: "+"ABCD"[p.c]+". "}${p.why}</div>`}
+ if(p.k=="order"){
+  h+=s.seq.map((x,n)=>`<button class="opt on" ${done?"disabled":""} onclick="unseq(${i},${n})"><i>${n+1}</i>${p.steps[x]}</button>`).join("");
+  const rest=s.mix.filter(x=>!s.seq.includes(x));
+  if(rest.length)h+=`<p class="mute">Tap the ${s.seq.length?"next":"first"} step</p>`+rest.map(x=>`<button class="opt" ${done?"disabled":""} onclick="seq(${i},${x})"><i>＋</i>${p.steps[x]}</button>`).join("");
+  if(done)h+=partScore(p,s)?'<span class="ok">✓ Correct order</span>':'<span class="no">✗ Order not right yet</span>';
+ }
+ if(p.k=="num")h+=p.f.map((f,j)=>{const id=`f${i}_${j}`,set_=`st(${k}).p[${i}]`;
+  let c=f.o?`<select id="${id}" ${done?"disabled":""} onchange="${set_}.v[${j}]=this.value"><option value="">Choose</option>${f.o.map((o,n)=>`<option value="${n}" ${s.v[j]===String(n)?"selected":""}>${o}</option>`).join("")}</select>`
+  :`<input type="text" id="${id}" inputmode="text" autocomplete="off" value="${esc(s.v[j]||"")}" ${done?"readonly":""} oninput="${set_}.v[${j}]=this.value">`+(f.u?`<select aria-label="Unit for ${f.label}" ${done?"disabled":""} onchange="${set_}.u[${j}]=this.value"><option value="">Unit</option>${UNITS.map(u=>`<option ${s.u[j]==u?"selected":""}>${u}</option>`).join("")}</select>`:"");
+  let m="";if(done)m=okField(f,s,j)?'<span class="ok">✓</span>':`<span class="no">✗ ${okVal(f,s.v[j])?"check the unit":""}</span>`;
+  return `<div class="row"><label style="min-width:104px;max-width:104px" for="${id}">${f.label}</label>${c}${m}</div>`}).join("");
+ if(p.k=="self"){
+  if(!learn)h+=`<p class="mute">Write your answer on paper. You will mark it after you submit.</p><label class="chk"><input type="checkbox" ${s.v[0]?"checked":""} onchange="st(${k}).p[${i}].v[0]=this.checked?'1':''"><span>I have written this answer</span></label>`;
+  else if(s.open)h+=`<p class="mute">Tick each point your answer has.</p>`+selfList(p,s,k,i);
+  else h+=`<p class="mute">Write it on paper first.</p><button onclick="openSelf(${i})">Show answer and self-mark</button>`;
+ }
+ return h+"</div>";
+}
+const solOf=q=>q.sol||q.parts.filter(p=>p.k=="order").flatMap(p=>p.steps);
+const modelHTML=q=>q.parts.map(p=>(p.label?`<p><b>${p.label}</b></p>`:"")+(p.k=="mc"?`<div class="step">${"ABCD"[p.c]}. ${p.o[p.c]}<br>${p.why}</div>`:p.k=="order"?p.steps.map((x,i)=>`<div class="step">${i+1}. ${x}</div>`).join(""):p.k=="self"?p.pts.map(x=>`<div class="step">${x[1]} (${fm(x[0])})</div>`).join(""):p.f.map(f=>`<div class="step">${f.label}: ${f.o?f.o[f.a]:f.a+" "+f.u}</div>`).join(""))).join("")+(q.sol||[]).map(x=>`<div class="step">${x}</div>`).join("");
+function show(){
+ const k=run.list[run.i],q=Q[k],s=st(k),learn=run.mode=="learn",last=run.i==run.list.length-1;
+ const pal=run.list.map((x,n)=>{let c=answered(x)?"done":"";if(learn&&st(x).checked&&!st(x).peek&&hasAuto(Q[x]))c=score(x)==Q[x].m?"good":c;return `<button class="${c}${n==run.i?" now":""}" aria-label="Question ${x+1}${c?", answered":""}" onclick="jump(${n})">${x+1}</button>`}).join("");
+ let h=`<div class="top"><div class="head"><button onclick="leave()">✕ Exit</button><span><b>Section ${SEC[q.sec][0]}</b></span>${learn?'<span class="mute">Learn</span>':`<b id="clock">${left()}</b>`}</div><div class="pal">${pal}</div></div>`;
+ if(ask){const n=run.list.filter(x=>!answered(x)).length;h+=`<div class="card" role="alertdialog"><h2>${ask=="exit"?"Leave this session?":"Submit your test?"}</h2><p>${ask=="exit"?"Your answers in this session will be lost.":n?n+(n>1?" questions are":" question is")+" still unanswered.":"All questions are answered."}</p><div class="seg"><button onclick="ask='';show()">Keep going</button><button class="pri" onclick="${ask=="exit"?"home()":"endTest()"}">${ask=="exit"?"Leave":"Submit"}</button></div></div>`}
+ h+=`<div class="card"><div class="mute">Q${k+1} · ${CH[q.c]} · ${q.m} mark${q.m>1?"s":""} · about ${fm(q.m*1.5)} min</div><div class="q">${q.q}</div>`;
+ const showDg=q.dg&&(!q.after||(learn&&(s.checked||s.steps||s.p.some(p=>p.open))));
+ if(showDg)h+=DG[q.dg]();
+ h+=q.parts.map((p,i)=>partHTML(q,k,p,s.p[i],i)).join("");
+ if(learn){
+  if(hasAuto(q)){const autos=q.parts.map((p,i)=>[p,i]).filter(([p])=>p.k!="self"),full=autos.every(([p,i])=>Math.abs(partScore(p,s.p[i])-p.m)<.001);
+   if(s.checked)h+=`<div class="banner ${full?"ok":"no"}" role="status">${full?"Well done! All checked parts are correct.":"Not quite. Try a hint or look at the steps."}${s.peek?" (Solution was opened first, so no marks for these parts.)":""}</div>`;
+   h+=`<div class="seg">${s.checked?`<button onclick="retry()">↺ Try again</button>`:`<button class="pri" onclick="check()">Check answer</button>`}</div>`}
+  const sol=solOf(q);
+  h+=`<div class="seg"><button onclick="hint()">💡 Hint</button>${sol.length?`<button onclick="step()" ${s.steps>=sol.length?"disabled":""}>Step ${Math.min(s.steps+1,sol.length)} of ${sol.length}</button>`:""}</div>`;
+  if(s.hint)h+=`<div class="step">💡 ${q.h}</div>`;
+  h+=sol.slice(0,s.steps).map(x=>`<div class="step">${x}</div>`).join("");
+  if(q.note&&(s.checked||s.steps||s.p.some(p=>p.open)))h+=`<p class="mute">Note: ${q.note}</p>`;
+ }
+ h+=`</div><div class="nav"><div><button onclick="go(-1)" ${run.i?"":"disabled"}>← Back</button>${!last?`<button class="pri" onclick="go(1)">Next →</button>`:`<button class="pri" onclick="${learn?"finish()":"submit()"}">${learn?"See results":"Submit test"}</button>`}</div></div>`;
+ app.innerHTML=h;
+ const n=$(".pal .now");if(n)n.parentNode.scrollLeft=n.offsetLeft-n.parentNode.clientWidth/2;
+}
+const cur=()=>st(run.list[run.i]);
+function pick(i,j){cur().p[i].mc=j;show()}
+function seq(i,x){cur().p[i].seq.push(x);show()}
+function unseq(i,n){cur().p[i].seq.splice(n,1);show()}
+function openSelf(i){cur().p[i].open=true;show()}
+function hint(){cur().hint=true;show()}
+function step(){const s=cur();s.steps++;if(!s.checked)s.peek=true;show()}
+function check(){cur().checked=true;show()}
+function retry(){cur().checked=false;show()}
+function jump(n){run.i=n;ask="";show();scrollTo(0,0)}
+function go(d){jump(run.i+d)}
+function leave(){ask="exit";show();scrollTo(0,0)}
+function submit(){ask="submit";show();scrollTo(0,0)}
+function endTest(){
+ if(!run||run.done)return;clearInterval(timer);run.done=true;ask="";
+ const w=run.list.filter(k=>Q[k].parts.some(p=>p.k=="self"));
+ if(!w.length)return finish();
+ app.innerHTML=`${BRAND}<h1>Mark your written answers</h1><p class="mute">Time is stopped. Tick only the points that are on your paper.</p>`+w.map(k=>`<div class="card"><b>Q${k+1}</b><div>${Q[k].q}</div>${Q[k].parts.map((p,i)=>p.k=="self"?`<p><b>${p.label}</b></p>${selfList(p,st(k).p[i],k,i)}`:"").join("")}</div>`).join("")+`<button class="pri" style="width:100%" onclick="finish()">Show my score</button>`;
+ scrollTo(0,0);
+}
+function finish(){
+ run.done=true;clearInterval(timer);
+ const got=r1(run.list.reduce((a,k)=>a+score(k),0)),max=marks(run.list),pc=Math.round(got/max*100),who=S.name.trim();
+ if(run.full){best[run.sec]=Math.max(best[run.sec]||0,pc);try{localStorage.setItem("veaPhysBest",JSON.stringify(best))}catch(e){}}
+ const wrong=run.list.filter(k=>score(k)<Q[k].m-.001);
+ app.innerHTML=`${BRAND}<div class="card" style="text-align:center"><h1>${pc==100?"Full marks":pc>=75?"Great work":pc>=40?"Good effort":"Keep practising"}${who?", "+esc(who):""}</h1><div class="ring" style="background:conic-gradient(var(--acc2) ${pc}%,var(--line) 0)"><div>${pc}%</div></div><p>${fm(got)} out of ${max} marks</p><p class="mute">Includes your self-marked written answers.</p></div>
+ <div class="row">${wrong.length?`<button class="pri" id="again">Revise ${wrong.length} question${wrong.length>1?"s":""}</button>`:""}<button onclick="home()">Home</button></div>
+ ${wrong.map(k=>`<details class="card"><summary>Q${k+1}: ${CH[Q[k].c]} (${fm(score(k))}/${Q[k].m})</summary><div class="q">${Q[k].q}</div>${Q[k].dg?DG[Q[k].dg]():""}${modelHTML(Q[k])}${Q[k].note?`<p class="mute">Note: ${Q[k].note}</p>`:""}</details>`).join("")}`;
+ scrollTo(0,0);
+ const a=$("#again");if(a)a.onclick=()=>{ask="";run={sec:run.sec,list:wrong,i:0,mode:"learn",st:{},done:false,full:false};show();scrollTo(0,0)};
+}
+/* Explore labs */
+const sl=(id,label,min,max,val,step_=1)=>`<label>${label}: <b id="${id}v">${val}</b><input type="range" id="${id}" min="${min}" max="${max}" step="${step_}" value="${val}"></label>`;
+const V=id=>+$("#"+id).value;
+const f2=x=>String(Math.round(x*100)/100);
+const plot=(pts,c="var(--acc)")=>PL(pts.map(p=>p.join(",")).join(" "),c);
+const LABS=[
+["Lens",sl("u","Object distance (cm)",5,80,30)+sl("f","Focal length (cm)",10,30,20),()=>{const u=V("u"),f=V("f");if(u==f)return "<p>Object at F: the image forms at infinity.</p>";const v=1/(1/f-1/u),m=-v/u,k=160/Math.max(80,Math.abs(v)),h=Math.min(30,80/Math.abs(m)),X=x=>180+x*k;
+ return `<svg viewBox="0 0 360 220">${L(5,110,355,110,"var(--mute)")}${L(180,15,180,205,"var(--acc)")}${AR2(X(-u),110,X(-u),110-h)}${AR2(X(v),110,X(v),110-m*h,"var(--acc2)")}${C(X(-f),110,3,"var(--ink)")}${C(X(f),110,3,"var(--ink)")}</svg><p>v = <b>${f2(v)} cm</b>, m = <b>${f2(m)}</b>, P = ${f2(100/f)} D<br>${v>0?"Real and inverted":"Virtual and erect"}, ${Math.abs(m)>1?"magnified":Math.abs(m)<1?"diminished":"same size"}. Black is the object, orange the image.</p>`}],
+["Capacitors in series",sl("c1","C₁ (μF)",1,12,2)+sl("c2","C₂ (μF)",1,12,3)+sl("c3","C₃ (μF)",1,12,6)+sl("vv","Battery (V)",1,24,12),()=>{const c=[V("c1"),V("c2"),V("c3")],C_=1/c.reduce((a,x)=>a+1/x,0),q=C_*V("vv");return `<p>Equivalent C = <b>${f2(C_)} μF</b><br>Charge on each = <b>${f2(q)} μC</b></p>`+c.map((x,i)=>`<p>V across C${i+1} = ${f2(q/x)} V</p><div class="bar"><i style="width:${q/x/V("vv")*100}%"></i></div>`).join("")}],
+["Double slit",sl("lam","Wavelength (nm)",400,700,600,10)+sl("d","Slit separation (mm)",0.1,0.6,0.28,0.01)+sl("D","Screen distance (m)",0.5,2,1.4,0.1),()=>{const b=V("lam")*1e-9*V("D")/(V("d")*1e-3)*1000;let g="";for(let x=0;x<360;x+=2){const y=(x-180)/360*40,I=Math.cos(Math.PI*y/b)**2;g+=`<rect x="${x}" y="20" width="2.5" height="90" fill="var(--acc2)" opacity="${I.toFixed(2)}"/>`}return `<svg viewBox="0 0 360 130">${g}${T(180,125,"screen: 40 mm wide")}</svg><p>Fringe width λD/d = <b>${f2(b)} mm</b><br>4th bright fringe from centre = ${f2(4*b)} mm</p>`}],
+["Photoelectric effect",sl("nu","Light frequency (× 10¹⁴ Hz)",4,10,7.21,0.01)+sl("nu0","Threshold frequency (× 10¹⁴ Hz)",4,8,5.6,0.01)+sl("I","Intensity (%)",10,100,50,10),()=>{const d=V("nu")-V("nu0"),K=6.63e-34*d*1e14;if(d<=0)return "<p><b>No emission.</b> The frequency is not above the threshold, whatever the intensity.</p>";return `<p>Kmax = <b>${f2(K/1.6e-19)} eV</b><br>Stopping potential = <b>${f2(K/1.6e-19)} V</b><br>Maximum speed = <b>${f2(Math.sqrt(2*K/9.1e-31)/1e5)} × 10⁵ m/s</b></p><p>Photocurrent (relative): ${V("I")}%</p><div class="bar"><i style="width:${V("I")}%"></i></div><p class="mute">Intensity changes the current, not the stopping potential.</p>`}],
+["LCR resonance",sl("r","Resistance (Ω)",5,100,20,5)+sl("l","Inductance (H)",0.1,1,0.5,0.1)+sl("c","Capacitance (μF)",5,50,20,5),()=>{const Rr=V("r"),l=V("l"),c=V("c")*1e-6,w0=1/Math.sqrt(l*c),p=[];for(let i=1;i<=170;i++){const w=2*w0*i/170;p.push([10+i*2,180-160*Rr/Math.hypot(Rr,w*l-1/(w*c))])}return `<svg viewBox="0 0 360 210">${L(10,180,355,180,"var(--mute)")}${plot(p)}${L(180,20,180,180,"var(--acc2)",'stroke-dasharray="4 4"')}${T(180,200,"ω₀")}${T(14,15,"current","start")}</svg><p>ω₀ = <b>${f2(w0)} rad/s</b>, f₀ = <b>${f2(w0/2/Math.PI)} Hz</b><br>At resonance Z = R = ${Rr} Ω. Smaller R gives a sharper peak.</p>`}],
+["Hydrogen transitions",sl("ni","Start level n",2,6,3)+sl("nf","End level n",1,5,2),()=>{const a=V("ni"),b=V("nf");if(b>=a)return "<p>For emission the end level must be lower than the start level.</p>";const dE=13.6*(1/b**2-1/a**2),Y=n=>15+180*(1/n**2);let g="";for(let n=1;n<=6;n++)g+=L(40,Y(n),300,Y(n),"var(--line)")+(n<4||n==6?T(320,Y(n)+4,"n="+n,"start"):"");return `<svg viewBox="0 0 360 215">${g}${AR2(170,Y(a),170,Y(b),"var(--acc2)")}</svg><p>Photon energy = <b>${f2(dE)} eV</b><br>Wavelength = <b>${f2(1240/dE)} nm</b><br>Series: <b>${["Lyman","Balmer","Paschen","Brackett","Pfund"][b-1]}</b></p>`}],
+["Rectifier",sl("full","0 = half-wave, 1 = full-wave",0,1,1)+sl("fr","Input frequency (Hz)",25,100,50,5),()=>{const full=V("full"),a=[],b=[];for(let x=0;x<=340;x++){const s=Math.sin(x/340*4*Math.PI);a.push([10+x,55-40*s]);b.push([10+x,180-55*(full?Math.abs(s):Math.max(0,s))])}return `<svg viewBox="0 0 360 200">${L(10,55,350,55,"var(--mute)")}${plot(a)}${T(10,12,"input","start")}${L(10,180,350,180,"var(--mute)")}${plot(b,"var(--acc2)")}${T(10,118,"output","start")}</svg><p>Ripple frequency = <b>${V("fr")*(full?2:1)} Hz</b></p>`}]
+];
+function lab(t){
+ app.innerHTML=`${BRAND}<button onclick="home()">← Home</button><h1>Explore: ${LABS[t][0]}</h1><div class="card"><div id="out" aria-live="polite"></div>${LABS[t][1]}</div>`;
+ const all=()=>document.querySelectorAll("input[type=range]");
+ const draw=()=>{all().forEach(e=>$("#"+e.id+"v").textContent=e.value);$("#out").innerHTML=LABS[t][2]()};
+ all().forEach(e=>e.oninput=draw);draw();scrollTo(0,0);
+}
+home();
+</script>
+<script>
+const VEA=(()=>{
+ const day=(o=0)=>{const d=new Date(Date.now()+o*864e5);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+ let D={xp:0,streak:0,last:"",day:"",today:{},got:{},rev:{},cont:null};
+ const load=()=>{try{Object.assign(D,JSON.parse(localStorage.getItem("vea1")||"{}"))}catch(e){}if(D.day!=day()){D.day=day();D.today={}}};
+ const save=()=>{try{localStorage.setItem("vea1",JSON.stringify(D))}catch(e){}};
+ load();
+ /* one missed day is forgiven */
+ const streak=()=>D.last&&D.last>=day(-2)?D.streak:0;
+ function toast(t){const e=document.createElement("div");e.className="toast";e.setAttribute("role","status");e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),1900)}
+ function log(course,id,full){
+  load();const k=course+":"+id,was=D.today[k];if(was=="f")return;
+  let xp=0;if(!was)xp=full?10:3;else if(full)xp=7;
+  if(D.last!=day()){D.streak=streak()+1;D.last=day()}
+  if(full){D.got[k]=1;const r=D.rev[k];if(r&&!was){r.box++;if(r.box>2)delete D.rev[k];else r.due=day([0,3,7][r.box])}}
+  else if(!was)D.rev[k]={box:0,due:day(1)};
+  D.today[k]=full?"f":"a";D.xp+=xp;save();if(xp)toast("+"+xp+" points"+(full?" ⭐":""));
+ }
+ const due=c=>Object.keys(D.rev).filter(k=>k.startsWith(c+":")&&D.rev[k].due<=day()).map(k=>+k.split(":")[1]);
+ const daily=(c,n)=>{let h=2166136261;for(const ch of day()+c)h=Math.imul(h^ch.charCodeAt(0),16777619)>>>0;const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;const j=(h>>>16)%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,5)};
+ return {D:()=>D,log,streak,due,daily,toast,cont(href,label){load();D.cont={href,label};save()}};
+})();
+
+const logQ=k=>VEA.log("p",k,score(k)>=Q[k].m-.001);
+{const c=check;check=function(){c();logQ(run.list[run.i])}
+ const j=jump;jump=function(n){const k=run.list[run.i];if(answered(k))logQ(k);j(n)}
+ const f=finish;finish=function(){const was=run.mode=="test"||true;if(was)run.list.forEach(k=>{if(answered(k))logQ(k)});f()}}
+function openSet(list,title){if(!list.length){home();VEA.toast(title);return}S.mode="learn";run={sec:-1,list,i:0,mode:"learn",st:{},done:false,full:false};ask="";clearInterval(timer);show();scrollTo(0,0)}
+function route(){const h=location.hash;let m;if(h=="#daily")openSet(VEA.daily("p",Q.length),"");else if(h=="#review")openSet(VEA.due("p"),"Nothing due today 🎉");else if(m=h.match(/^#c(\d+)$/)){openSet(pool(-1,+m[1]),"No questions here");VEA.cont("physics.html#c"+m[1],"Physics: "+CH[+m[1]])}}
+route();addEventListener("hashchange",route);
+
+/* flowing dots on currents, rays and waves */
+new MutationObserver(()=>{document.querySelectorAll('figure svg [stroke="var(--acc2)"],#out svg [stroke="var(--acc2)"]').forEach(e=>{if(/^(line|polyline|path)$/.test(e.tagName))e.classList.add("flow")})}).observe(document.getElementById("app"),{childList:true,subtree:true});
+</script>
+</body>
+</html>

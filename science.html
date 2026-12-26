@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visesh Edu Academy: Class X Science</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%2264%22%20height%3D%2264%22%20role%3D%22img%22%20aria-label%3D%22Visesh%20Edu%20Academy%20logo%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2226%22%20fill%3D%22%232e2378%22/%3E%3Cpath%20class%3D%22v%22%20pathLength%3D%221%22%20d%3D%22M18%2030%20L42%2076%20L50%2076%20L50%2062%20L62%2062%20L62%2048%20L74%2048%20L74%2036%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20class%3D%22sp%22%20d%3D%22M77%208%20L80.5%2017.5%20L90%2021%20L80.5%2024.5%20L77%2034%20L73.5%2024.5%20L64%2021%20L73.5%2017.5%20Z%22%20fill%3D%22%23ffb02e%22/%3E%3C/svg%3E">
+<meta name="claude:search" content="Class X science revision with 29 board-style topics, timed tests and sliders.">
+<style>
+:root{--bg:#f5f4fb;--card:#fff;--ink:#1d1b38;--mute:#605d7c;--line:#dedcee;--acc:#3b2f8f;--on:#fff;--acc2:#d97706;--ok:#17733f;--no:#b3261e;--soft:#eeecfa;--okbg:#e5f5ec;--nobg:#fdecea;--sh:0 2px 10px rgba(40,30,100,.07)}
+@media (prefers-color-scheme:dark){:root{--bg:#121124;--card:#1b1a33;--ink:#ecebf8;--mute:#aaa7c6;--line:#34325a;--acc:#a99cff;--on:#171334;--acc2:#ffb347;--ok:#74d69d;--no:#ff9189;--soft:#27244a;--okbg:#15342a;--nobg:#3d1f26;--sh:none}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:12px 14px 90px}
+h1{font-size:1.5rem;margin:.2em 0;line-height:1.25}h2{font-size:1.05rem;margin:0 0 .6em}
+.brand{display:flex;gap:10px;align-items:center;margin:4px 0 12px}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:800;font-size:1.1rem;border-bottom:4px solid var(--acc2);flex:none}
+.brand b{display:block;line-height:1.2}.brand span{font-size:.82rem;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0;box-shadow:var(--sh)}
+button{font:inherit;min-height:46px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 16px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--acc)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:700}
+button.on{border-color:var(--acc);background:var(--soft);font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+button.opt:disabled{opacity:.9}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin:8px 0}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:8px 0}
+.opt i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--soft);display:grid;place-items:center;flex:none;font-weight:700}
+.opt.on i{background:var(--acc);color:var(--on)}
+.opt.good{border-color:var(--ok);background:var(--okbg)}.opt.bad{border-color:var(--no);background:var(--nobg)}
+.topic{display:flex;gap:8px;margin:8px 0}
+.topic .go{flex:1;display:flex;gap:12px;align-items:center;text-align:left}
+.ico{width:40px;height:40px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-weight:700;color:var(--acc);flex:none}
+.topic small{display:block;color:var(--mute);font-weight:400}
+input[type=text]{font:inherit;width:130px;min-height:46px;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input.name{width:100%}
+input[type=range]{width:100%;height:32px;accent-color:var(--acc)}
+.mute{color:var(--mute);font-size:.9rem}.stars{color:var(--acc2);letter-spacing:2px}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--no);font-weight:600}
+.banner{border-radius:12px;padding:10px 14px;margin:10px 0;font-weight:700}
+.banner.ok{background:var(--okbg)}.banner.no{background:var(--nobg)}
+.q{font-size:1.08rem;margin:6px 0 10px}
+.step{border-left:4px solid var(--acc);padding:8px 12px;margin:8px 0;background:var(--soft);border-radius:0 10px 10px 0}
+table{border-collapse:collapse;width:100%;font-size:.88rem;text-align:center}td,th{border:1px solid var(--line);padding:5px}
+.scroll{overflow-x:auto}
+svg{width:100%;height:auto;max-height:320px;touch-action:none}
+svg text{fill:var(--ink);font-size:13px}
+.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.grid6 div{border:1px solid var(--line);border-radius:6px;text-align:center;font-size:.8rem;padding:7px 0}
+.grid6 div.hit{background:var(--acc);color:var(--on)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc2)}
+.top{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+#clock{font-variant-numeric:tabular-nums;font-size:1.15rem}#clock.low{color:var(--no)}
+.pal{display:flex;gap:6px;overflow-x:auto;padding:4px 2px}
+.pal button{min-height:40px;min-width:40px;padding:0;border-radius:50%;flex:none;font-size:.9rem}
+.pal .done{background:var(--soft);border-color:var(--acc)}.pal .good{background:var(--okbg);border-color:var(--ok)}.pal .bad{background:var(--nobg);border-color:var(--no)}
+.pal .now{outline:3px solid var(--acc2);outline-offset:-1px;font-weight:800}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));z-index:3}
+.nav div{max-width:692px;margin:0 auto;display:grid;grid-template-columns:1fr 2fr;gap:10px}
+.ring{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;margin:6px auto 12px}
+.ring div{width:104px;height:104px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:1.8rem;font-weight:800}
+summary{cursor:pointer;font-weight:600}
+figure{margin:12px 0;text-align:center}figure svg{max-height:240px}
+.sec{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:8px 0}
+select{font:inherit;min-height:46px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:6px;max-width:100%}
+.part{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:6px 0;padding:10px;border:1.5px solid var(--line);border-radius:12px}
+.chk input{width:22px;height:22px;flex:none;accent-color:var(--acc)}
+.row input[type=text]{width:92px}
+
+.hl{display:inline-block;margin:0 0 10px;color:var(--acc);font-weight:600}
+a:focus-visible{outline:3px solid var(--acc2)}
+
+.lg .v{stroke-dasharray:1;animation:draw 1.4s ease both}.lg .sp{transform-origin:77px 21px;animation:tw 2.4s ease-in-out 1.2s infinite}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes tw{50%{transform:scale(1.25) rotate(45deg)}}
+.flow{stroke-dasharray:2 9!important;stroke-linecap:round;stroke-width:4!important;animation:march 1s linear infinite}
+@keyframes march{to{stroke-dashoffset:-22}}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#2e2378;color:#fff;border-radius:30px;padding:10px 20px;font-weight:700;z-index:20;animation:rise 1.8s ease forwards;pointer-events:none;white-space:nowrap}
+@keyframes rise{0%{opacity:0;translate:0 20px}15%,75%{opacity:1;translate:0 0}100%{opacity:0;translate:0 -30px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body.still *{animation-play-state:paused!important}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const CH=["Chemical Reactions and Equations","Acids, Bases and Salts","Metals and Non-metals","Carbon and its Compounds","Life Processes","Control and Coordination","How do Organisms Reproduce?","Heredity","Light: Reflection and Refraction","The Human Eye and the Colourful World","Electricity","Magnetic Effects of Electric Current","Our Environment"];
+const num=(label,f)=>({k:"num",label,f,m:f.reduce((a,x)=>a+x.m,0)});
+const F=(label,a,u,m)=>({label,a,u,m});
+const CHOICE=(label,o,a,m)=>({label,o,a,m});
+const order=(label,m,steps)=>({k:"order",label,m,steps});
+const self=(label,pts)=>({k:"self",label,pts,m:pts.reduce((a,x)=>a+x[0],0)});
+const Q=[];
+const add=(c,sec,s,q,parts,x={})=>Q.push({c,sec,s,q,parts,m:parts.reduce((a,p)=>a+p.m,0),...x});
+const tb=r=>`<div class="scroll"><table>${r.map(x=>`<tr>${x.map(y=>`<td>${y}</td>`).join("")}</tr>`).join("")}</table></div>`;
+add(0,0,3,"Green crystals of ferrous sulphate are heated in a dry boiling tube. (i) What colour change is seen? (ii) Name the gases given off and their smell. (iii) Write the balanced equation and name the type of reaction.",[self("Write your answer on paper.",[[1,"The green crystals lose water and turn white, then leave reddish-brown ferric oxide (Fe₂O₃)"],[1,"Sulphur dioxide (SO₂) and sulphur trioxide (SO₃), smelling of burning sulphur"],[1,"2FeSO₄(s) → (heat) Fe₂O₃(s) + SO₂(g) + SO₃(g): thermal decomposition"]])],{h:"Water leaves first, then the salt breaks down."});
+add(0,0,2,"In the reaction CuO + H₂ → Cu + H₂O, name the substance oxidised, the substance reduced, the oxidising agent and the reducing agent.",[num("Choose one for each.",[CHOICE("Oxidised",["H₂","CuO"],0,.5),CHOICE("Reduced",["H₂","CuO"],1,.5),CHOICE("Oxidising agent",["H₂","CuO"],1,.5),CHOICE("Reducing agent",["H₂","CuO"],0,.5)])],{h:"Which one gains oxygen?",sol:["H₂ is oxidised: it gains oxygen","CuO is reduced: it loses oxygen","Oxidising agent: CuO. Reducing agent: H₂","The substance that is reduced is the oxidising agent"]});
+add(1,0,2,"How is Plaster of Paris prepared? Write the equation for its preparation and for its setting. Why must it be stored in a moisture-proof container?",[self("Write your answer on paper.",[[1,"Gypsum heated at 373 K loses water: CaSO₄·2H₂O → CaSO₄·½H₂O + 1½H₂O"],[1,"Setting: CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O"],[1,"Moisture turns it back into gypsum, a hard solid, so it can no longer be used"]])],{h:"Gypsum and water are the key."});
+add(1,0,2,"Write the chemical name and formula of baking soda. How is it made from common salt? What happens when it is heated?",[self("Write your answer on paper.",[[1,"Sodium hydrogencarbonate, NaHCO₃"],[1,"NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃"],[1,"On heating: 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂ (the CO₂ makes cakes soft and spongy)"]])],{h:"Think of the gas that makes cakes rise."});
+add(1,0,2,"How is bleaching powder made? Give two uses.",[self("Write your answer on paper.",[[1,"Chlorine is passed over dry slaked lime: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O"],[1,"Any two uses: bleaching cotton and linen, bleaching wood pulp, disinfecting drinking water, oxidising agent in industry"]])],{h:"A gas passed over slaked lime."});
+add(2,0,2,"Distinguish between roasting and calcination, with one equation for each.",[self("Draw a two-column table on paper.",[[1,"Roasting: sulphide ores, strong heating in excess air, SO₂ released. Calcination: carbonate ores, strong heating in limited air, CO₂ released"],[1,"Roasting: 2ZnS + 3O₂ → 2ZnO + 2SO₂"],[1,"Calcination: ZnCO₃ → ZnO + CO₂"]])],{h:"One is for sulphides, one for carbonates."});
+add(2,0,2,"Show the formation of magnesium chloride (MgCl₂) by electron transfer. Why do ionic compounds have high melting points? (Mg = 12, Cl = 17)",[self("Draw the dot structures on paper.",[[1,"Mg (2, 8, 2) loses two electrons: Mg → Mg²⁺ + 2e⁻"],[1,"Each Cl (2, 8, 7) gains one electron, giving [Mg²⁺][Cl⁻]₂ with 8 dots round each Cl⁻"],[1,"Strong attraction between opposite ions needs much energy to break"]])],{h:"Write the electronic configurations first."});
+add(3,0,2,"What is a micelle? Explain the cleaning action of soap.",[self("(i) What is a micelle?",[[1,"A cluster of soap molecules in water with tails pointing inwards and ionic heads outwards"]]),order("(ii) Arrange the cleaning action.",2,["The water-hating carbon tail attaches to oily dirt while the ionic head stays in water","The dirt is trapped in the centre of a micelle","Rubbing loosens the micelles","Water rinses them away"])],{h:"Tail loves oil, head loves water.",dg:"micelle",after:1});
+add(3,0,3,"What happens when ethanol is warmed with ethanoic acid in the presence of concentrated sulphuric acid? Write the equation. What is saponification?",[self("Write your answer on paper.",[[1,"A sweet-smelling ester, ethyl ethanoate, forms (esterification)"],[1,"CH₃COOH + C₂H₅OH → (conc. H₂SO₄) CH₃COOC₂H₅ + H₂O"],[1,"Saponification: an ester reacts with NaOH to give the alcohol and the sodium salt of the acid, used to make soap"]])],{h:"Fruity smell."});
+add(4,1,2,"Name the four chambers of the human heart and state what each one does. Why do ventricles have thicker walls than atria?",[self("Write your answer on paper.",[[.5,"Right atrium receives deoxygenated blood from the body"],[.5,"Right ventricle pumps it to the lungs"],[.5,"Left atrium receives oxygenated blood from the lungs"],[.5,"Left ventricle pumps it to the whole body"],[1,"Ventricles pump blood to the organs at higher pressure, so they need thicker walls"]])],{h:"Atria receive, ventricles pump."});
+add(4,1,2,"What is double circulation? Why is it necessary in human beings?",[order("Arrange one complete trip, starting from the body.",1,["Body","Right side of heart","Lungs","Left side of heart","Back to the body"]),self("Explain on paper.",[[1,"Blood passes through the heart twice in one complete trip round the body"],[1,"It keeps oxygenated and deoxygenated blood separate, giving the efficient oxygen supply humans need for their high energy use, including a constant body temperature"]])],{h:"The heart is visited twice.",dg:"double",after:1});
+add(4,1,2,"Name the main parts of a nephron and explain how urine is formed.",[self("(i) Name the parts.",[[1,"Glomerulus, Bowman's capsule, tubule and collecting duct"]]),order("(ii) Arrange the path of urine formation.",3,["Filtration: blood is filtered under pressure from the glomerulus into Bowman's capsule","Selective reabsorption: glucose, amino acids, salts and most water are taken back in the tubule","The urine left passes into the collecting duct","It goes through the ureter to the urinary bladder"]),self("(iii) What decides how much water is reabsorbed?",[[1,"How much excess water is in the body and how much dissolved waste must be removed"]])],{h:"Filter, take back, collect."});
+add(5,1,2,"What is a reflex arc? Show the path when a hand touches a hot plate. Why are reflex actions quick?",[self("(i) Define and explain.",[[.5,"The path taken by nerve impulses in a reflex action"],[.5,"Quick because the response comes from the spinal cord without waiting for the brain to think"]]),order("(ii) Arrange the path.",2,["Receptor (skin)","Sensory neuron","Spinal cord (relay neuron)","Motor neuron","Effector (arm muscle)"])],{h:"Start at the skin, end at the muscle."});
+add(5,1,1,"Name the three main regions of the human brain and give one function of each.",[self("Write your answer on paper.",[[1,"Forebrain: thinking, memory, hearing, sight, smell, feeling of hunger"],[1,"Midbrain: some involuntary actions, such as change in pupil size"],[1,"Hindbrain: medulla (blood pressure, salivation, vomiting) or cerebellum (posture, balance, precise voluntary actions)"]])],{h:"Fore, mid and hind."});
+add(6,1,3,"(i) Name the male and female parts of a flower and their sub-parts. (ii) What is pollination? (iii) What happens from pollination to seed formation?",[self("(i) and (ii)",[[1,"Male: stamen (anther and filament)"],[1,"Female: carpel or pistil (stigma, style and ovary)"],[1,"Pollination is the transfer of pollen from anther to stigma (self within one plant, cross between two)"]]),order("(iii) Arrange the events.",2,["Pollen lands on the stigma","A pollen tube grows down the style to the ovary","The male germ cell fuses with the egg in the ovule, forming the zygote","The zygote becomes the embryo, the ovule the seed and the ovary the fruit"])],{h:"Follow the pollen tube."});
+add(6,1,2,"Name three types of contraceptive method, with one example and how each one works.",[self("Write your answer on paper.",[[1,"Barrier, for example condom: stops sperm from reaching the egg"],[1,"Hormonal, for example oral pills: change hormone balance so eggs are not released"],[1,"Surgical, for example blocking the vas deferens or fallopian tubes: stops sperm or egg transfer"]])],{h:"Barrier, hormonal and one more."});
+add(7,1,3,"Mendel crossed a pure tall pea plant (TT) with a pure short one (tt). Show the F1 and F2 generations. Give the F2 ratios. What did he conclude?",[self("(i) Draw the cross on paper.",[[1,"F1: all Tt, all tall"],[1,"F2 from Tt × Tt: TT, Tt, Tt and tt"]]),num("(ii) Choose the F2 ratios.",[CHOICE("Phenotypic (tall : short)",["1 : 1","3 : 1","1 : 2 : 1"],1,1),CHOICE("Genotypic (TT : Tt : tt)",["3 : 1","2 : 1 : 1","1 : 2 : 1"],2,1)]),self("(iii) Conclusion",[[1,"Tallness is dominant and shortness recessive; the short trait was hidden in F1, not lost"]])],{h:"Make a 2 × 2 square.",sol:["F1: Tt, all tall","F2: "+"TT, Tt, Tt, tt","Phenotypic 3 : 1 and genotypic 1 : 2 : 1"]});
+add(7,1,2,"With a cross, show how the sex of a child is determined in human beings. Is the mother responsible for the sex of the child?",[self("Draw the cross on paper.",[[1,"Mother gives only X; father gives X or Y"],[1,"XX is a girl and XY a boy, a 50% chance of each"],[1,"No: it depends on whether the sperm carries X or Y, which is chance"]])],{h:"What can an egg carry?"});
+add(8,2,3,"Draw a ray diagram for an object placed between F₁ and 2F₁ of a convex lens. State the position, nature and size of the image.",[self("(i) Draw the ray diagram on paper.",[[1,"Ray parallel to the axis passes through F₂ and ray through the optical centre goes straight"]]),num("(ii) Choose.",[CHOICE("Position",["Between F₂ and 2F₂","At 2F₂","Beyond 2F₂"],2,1),CHOICE("Nature",["Real and inverted","Virtual and erect"],0,.5),CHOICE("Size",["Diminished","Same size","Enlarged"],2,.5)])],{h:"Draw two rays.",dg:"lens",after:1,sol:["Image beyond 2F₂ on the other side","Real and inverted","Enlarged"]});
+add(8,2,3,"An object is placed 30 cm from a convex lens of focal length 20 cm. Find the position and nature of the image and the magnification.",[num("",[F("Image distance v",60,"cm",1),F("Magnification m",-2,"",1),CHOICE("Nature",["Real, inverted, enlarged","Virtual, erect, enlarged","Real, inverted, diminished"],0,1)])],{h:"u = −30 cm, f = +20 cm.",dg:"lens",after:1,sol:["u = −30 cm, f = +20 cm","1/v = 1/20 − 1/30 = 1/60, so v = +60 cm","m = v/u = 60/(−30) = −2","Real, inverted and twice the size"]});
+add(9,2,3,"(i) Compare myopia and hypermetropia. (ii) The far point of a myopic person is 2 m. Find the power and type of lens needed.",[self("(i) Draw a comparison table.",[[.5,"Problem: myopia cannot see far objects clearly, hypermetropia cannot see near ones"],[.5,"Image: in front of the retina versus behind it"],[1,"Cause: lens too curved or eyeball too long, versus focal length too long or eyeball too small"],[1,"Correction: concave lens versus convex lens"]]),num("(ii)",[F("Power",-.5,"D",1),CHOICE("Lens",["Concave","Convex"],0,1)])],{h:"Object at infinity, image at the far point.",sol:["u = ∞ and v = −2 m","1/f = 1/v − 1/u gives f = −2 m","P = 1/f = −0.5 D, a concave lens"]});
+add(9,2,2,"Why does a clear sky look blue? What would an astronaut in space see?",[self("Write your answer on paper.",[[1,"Fine particles of air scatter shorter wavelengths (blue) more than longer ones (red), and the scattered blue light reaches our eyes"],[1,"An astronaut sees a dark sky because there is no atmosphere to scatter light"]])],{h:"Which colour scatters most?"});
+add(10,2,3,"A 4 Ω resistor is joined in series with a parallel combination of 6 Ω and 3 Ω. The battery is 12 V. Find the total resistance, total current, current through each parallel resistor and total power.",[num("Round to 2 decimals.",[F("Total resistance",6,"Ω",1),F("Total current",2,"A",1),F("Current in 6 Ω",.67,"A",1),F("Current in 3 Ω",1.33,"A",1),F("Total power",24,"W",1)])],{h:"Solve the parallel part first.",dg:"circuit",sol:["1/R = 1/6 + 1/3 = 1/2, so R = 2 Ω and total = 6 Ω","I = 12/6 = 2 A","Voltage across parallel part = 2 × 2 = 4 V","I₆ = 4/6 = 0.67 A and I₃ = 4/3 = 1.33 A","P = VI = 12 × 2 = 24 W"]});
+add(10,2,2,"Why are household appliances connected in parallel and not in series? Give three reasons.",[self("Write your answer on paper.",[[1,"Each appliance gets the full supply voltage (220 V)"],[1,"Each can be switched on or off separately and if one fails the others keep working"],[1,"Each draws the current it needs; in series all would carry the same current"]])],{h:"Voltage, switching and current."});
+add(11,2,2,"What is a solenoid? Describe the magnetic field inside it. How can it be used to make an electromagnet?",[self("Write your answer on paper.",[[1,"A coil of many circular turns of insulated copper wire wrapped closely as a cylinder"],[1,"Its field is like a bar magnet's; inside, the lines are parallel and straight, so the field is uniform"],[1,"Put a soft iron core inside and pass current; it is a strong magnet while current flows"]])],{h:"It behaves like a bar magnet.",dg:"solenoid",after:1});
+add(11,2,2,"State the right-hand thumb rule. A current flows from east to west in a horizontal power line. What is the direction of the field directly below it?",[self("(i) State the rule.",[[1,"Hold the conductor in the right hand with the thumb along the current; the curled fingers show the field lines"]]),num("(ii)",[CHOICE("Field below the wire",["North to south","South to north","East to west","West to east"],0,1)])],{h:"Point your thumb west.",sol:["Thumb pointing west: below the wire the field is from north to south"]});
+add(11,2,2,"(i) Name the three wires in a domestic circuit and their usual colours. (ii) What is the function of the earth wire? (iii) What causes short-circuiting and overloading?",[self("Write your answer on paper.",[[1,"Live (red), neutral (black), earth (green)"],[1,"The earth wire joins the metal body to the earth, so leaked current flows away and the user is not badly shocked"],[1,"Short circuit: live and neutral touch and current rises suddenly. Overloading: too many appliances on one socket"]])],{h:"Three wires, one for safety."});
+add(12,1,3,"State the 10% law. In the food chain Grass → Grasshopper → Frog → Snake, the grass has 20,000 J of energy. How much reaches the snake? Why are food chains usually short?",[self("(i) State the law.",[[1,"On average only 10% of the energy at one trophic level passes to the next"]]),num("(ii)",[F("Energy reaching the snake",20,"J",1)]),self("(iii) Why short?",[[1,"So little energy is left after four levels that chains usually have only three or four steps"]])],{h:"Take 10% at each step.",dg:"pyramid",after:1,sol:["Grass 20,000 J → Grasshopper 2,000 J","Frog 200 J → Snake 20 J"]});
+add(12,1,2,"What is biological magnification? Which organism in a food chain is affected the most?",[self("Write your answer on paper.",[[1,"The increase in harmful non-biodegradable chemicals (such as pesticides) at each higher trophic level"],[1,"The top level, for example human beings, as the chemicals build up and are not broken down"]])],{h:"What happens to chemicals that do not break down?"});
+/* diagrams drawn for this app: the booklet has none */
+const L=(x1,y1,x2,y2,c="var(--ink)",x="")=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="2" ${x}/>`;
+const T=(x,y,t,a="middle")=>`<text x="${x}" y="${y}" text-anchor="${a}">${t}</text>`;
+const R=(x,y,w,h,f="var(--card)",s="var(--ink)")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" stroke="${s}" stroke-width="2"/>`;
+const C=(x,y,r,f="none",s="var(--ink)")=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="2"/>`;
+const PL=(p,c="var(--ink)",f="none",x="")=>`<polyline points="${p}" fill="${f}" stroke="${c}" stroke-width="2" ${x}/>`;
+const head=(x,y,dx,dy,c="var(--ink)")=>{const n=Math.hypot(dx,dy),u=dx/n,v=dy/n;return `<polygon points="${x},${y} ${x-9*u+5*v},${y-9*v-5*u} ${x-9*u-5*v},${y-9*v+5*u}" fill="${c}"/>`};
+const AR2=(x1,y1,x2,y2,c="var(--ink)")=>L(x1,y1,x2,y2,c)+head(x2,y2,x2-x1,y2-y1,c);
+const cellV=(x,y)=>R(x-9,y-9,18,18,"var(--card)","none")+L(x-4,y-12,x-4,y+12)+L(x+4,y-6,x+4,y+6);
+const diode=(x,y)=>`<polygon points="${x-9},${y-9} ${x-9},${y+9} ${x+7},${y}" fill="var(--acc)"/>`+L(x+8,y-10,x+8,y+10);
+const svg=(b,t)=>`<figure><svg viewBox="0 0 360 220" role="img" aria-label="${t}">${b}</svg><figcaption class="mute">${t}</figcaption></figure>`;
+const DG={
+lens:()=>{const o=170,k=2.6,X=v=>o+v*k,y=110,h=28;return svg(L(10,y,350,y,"var(--mute)")+`<ellipse cx="${o}" cy="${y}" rx="9" ry="90" fill="var(--soft)" stroke="var(--acc)"/>`+AR2(X(-30),y,X(-30),y-h)+AR2(X(60),y,X(60),y+2*h)+L(X(-30),y-h,o,y-h,"var(--acc2)")+L(o,y-h,X(60),y+2*h,"var(--acc2)")+L(X(-30),y-h,X(60),y+2*h,"var(--acc2)")+C(X(-20),y,3,"var(--ink)")+C(X(20),y,3,"var(--ink)")+T(X(-20),y+18,"F")+T(X(20),y-8,"F′")+T(X(-30),y+18,"object")+T(X(60)-6,y+2*h+16,"image"),"Ray diagram to scale: object between F₁ and 2F₁")},
+circuit:()=>svg(PL("176,180 40,180 40,70 200,70 200,40 320,40 320,70 340,70 340,180 184,180","var(--acc2)","none",'class="flow"')+PL("200,70 200,100 320,100 320,70","var(--acc2)","none",'class="flow"')+PL("40,70 90,70")+R(90,60,60,20)+T(120,50,"4 Ω")+PL("150,70 200,70 200,40 230,40")+PL("200,70 200,100 230,100")+R(230,30,60,20)+T(260,24,"6 Ω")+R(230,90,60,20)+T(260,128,"3 Ω")+PL("290,40 320,40 320,100 290,100")+PL("320,70 340,70 340,180 40,180 40,70")+cellV(180,180)+T(180,210,"12 V"),"Series-parallel circuit"),
+micelle:()=>svg([0,1,2,3,4,5,6,7,8,9,10,11].map(i=>{const a=i*Math.PI/6,x=180+80*Math.cos(a),y=110+80*Math.sin(a);return L(180+28*Math.cos(a),110+28*Math.sin(a),x,y)+C(x,y,7,"var(--acc)")}).join("")+C(180,110,26,"var(--acc2)")+T(180,115,"dirt")+T(290,40,"ionic head","start")+T(285,200,"carbon tail","start"),"A micelle"),
+double:()=>svg([["Lungs",180,30],["Left side of heart",285,110],["Body",180,190],["Right side of heart",75,110]].map(a=>R(a[1]-70,a[2]-18,140,36,"var(--soft)")+T(a[1],a[2]+5,a[0])).join("")+AR2(75,90,140,48)+AR2(220,48,285,90)+AR2(285,130,220,172)+AR2(140,172,75,130),"Double circulation"),
+solenoid:()=>svg(R(90,80,180,60,"var(--soft)")+[0,1,2,3,4,5,6,7].map(i=>L(100+i*22,78,112+i*22,142,"var(--acc)")).join("")+[95,110,125].map(y=>AR2(100,y,268,y,"var(--acc2)")).join("")+PL("270,100 320,80 330,30 30,30 40,80 90,100","var(--mute)","none",'stroke-dasharray="5 4"')+head(180,30,-1,0,"var(--mute)")+T(70,160,"S")+T(290,160,"N")+T(180,190,"uniform field inside, S to N"),"Field of a solenoid"),
+pyramid:()=>svg([["Snake: 20 J",70],["Frog: 200 J",140],["Grasshopper: 2,000 J",220],["Grass: 20,000 J",300]].map((a,i)=>R(180-a[1]/2,20+i*46,a[1],40,"var(--soft)")+T(180,45+i*46,a[0])).join(""),"Energy at each trophic level (not to scale)")
+};
+"use strict";
+const $=s=>document.querySelector(s),app=$("#app");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SEC=[["Ch","Chemistry"],["Bi","Biology"],["Ph","Physics"]];
+const UNITS=["A","V","Ω","W","J","eV","MeV","Hz","rad/s","nm","m","cm","D","μF","μC","m/s","N/m","degrees"];
+const marks=a=>a.reduce((s,k)=>s+Q[k].m,0),r1=x=>Math.round(x*100)/100,fm=x=>String(r1(x));
+const BRAND=`<div class="brand"><svg class="lg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="46" height="46" role="img" aria-label="Visesh Edu Academy logo"><rect width="100" height="100" rx="26" fill="#2e2378"/><path class="v" pathLength="1" d="M18 30 L42 76 L50 76 L50 62 L62 62 L62 48 L74 48 L74 36" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path class="sp" d="M77 8 L80.5 17.5 L90 21 L80.5 24.5 L77 34 L73.5 24.5 L64 21 L73.5 17.5 Z" fill="#ffb02e"/></svg><div><b>Visesh Edu Academy</b><span>CBSE Class X Science</span></div></div><a class="hl" href="index.html">⌂ All courses</a>`;
+let S={name:"",mode:"learn",ch:-1,scope:-1},run=null,timer=null,ask="",best={};
+try{best=JSON.parse(localStorage.getItem("veaSciBest")||"{}")}catch(e){}
+const pool=(sec,ch)=>Q.map((q,i)=>i).filter(i=>(sec<0||Q[i].sec==sec)&&(ch==-1||(ch==-2?Q[i].s==3:Q[i].c==ch)));
+const mins=a=>Math.ceil(marks(a)*1.5);
+function set(k,v){S[k]=v;home()}
+function home(){
+ clearInterval(timer);run=null;ask="";
+ const test=S.mode=="test",ch=test?-1:S.ch;
+ const b=(on,t,f)=>`<button class="${on?"on":""}" aria-pressed="${on}" onclick="${f}">${t}</button>`;
+ const card=(i,l,t)=>{const a=pool(i,ch);return `<button class="sec" ${a.length?"":"disabled"} onclick="start(${i})"><span class="ico" aria-hidden="true">${l}</span><span><b>${t}</b><br><span class="mute">${a.length} question${a.length==1?"":"s"} · ${marks(a)} marks${test?" · "+mins(a)+" min":""}${best[i]!=null&&ch==-1?" · best "+best[i]+"%":""}</span></span></button>`};
+ app.innerHTML=`${BRAND}<h1>Science: 29 Key Topics</h1><p class="mute">13 chapters across Chemistry, Biology and Physics.</p>
+ <div class="card"><h2><label for="who">Your name (optional)</label></h2><input type="text" id="who" class="name" value="${esc(S.name)}" oninput="S.name=this.value"></div>
+ <div class="card"><h2>Mode</h2><div class="seg">${b(!test,"📘 Learn","set('mode','learn')")}${b(test,"⏱ Timed test","set('mode','test')")}</div>
+ <p class="mute">${test?"1.5 minutes per mark. Written answers are self-marked after you submit.":"Hints, checking, diagrams and step-marked answers."}</p>
+ ${test?"":`<label for="ch">Chapter</label><br><select id="ch" style="width:100%" onchange="set('ch',+this.value)"><option value="-1">All 13 chapters</option><option value="-2" ${S.ch==-2?"selected":""}>★★★ topics only</option>${CH.map((c,i)=>`<option value="${i}" ${S.ch==i?"selected":""}>${c}</option>`).join("")}</select>`}</div>
+ <div class="card"><h2>${test?"Choose a test":"Choose a subject"}</h2>${card(-1,"★",test?"Full paper":"All subjects")}${SEC.map((s,i)=>card(i,s[0],s[1])).join("")}</div>
+ <div class="card"><h2>Explore the ideas</h2><div class="row">${LABS.map((l,i)=>`<button onclick="lab(${i})">${l[0]}</button>`).join("")}</div></div>
+ <p class="mute">Practice material, AI-generated. Not affiliated with or endorsed by CBSE.</p>`;
+ scrollTo(0,0);
+}
+function start(sec){
+ const list=pool(sec,S.mode=="test"?-1:S.ch);
+ run={sec,list,i:0,mode:S.mode,st:{},done:false,full:S.mode=="test"||S.ch==-1,end:Date.now()+mins(list)*60000};
+ clearInterval(timer);if(run.mode=="test")timer=setInterval(tick,500);
+ show();scrollTo(0,0);
+}
+const left=()=>{const s=Math.max(0,Math.ceil((run.end-Date.now())/1000)),h=Math.floor(s/3600);return (h?h+":"+String(Math.floor(s/60)%60).padStart(2,"0"):Math.floor(s/60))+":"+String(s%60).padStart(2,"0")};
+function tick(){if(!run||run.done)return;const e=$("#clock");if(e){e.textContent=left();e.classList.toggle("low",run.end-Date.now()<300000)}if(Date.now()>=run.end)endTest()}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}if(a.every((x,i)=>x==i))a.push(a.shift());return a}
+function st(k){return run.st[k]||(run.st[k]={p:Q[k].parts.map(p=>({mc:null,v:[],u:[],seq:[],mix:p.k=="order"?shuffle(p.steps.length):null,tick:[],open:false})),checked:false,steps:0,hint:false,peek:false})}
+function toNum(s){s=String(s||"").replace(/−/g,"-").replace(/,/g,"").trim();return /^-?\d*\.?\d+([eE]-?\d+)?$/.test(s)?+s:NaN}
+const okVal=(f,v)=>f.o?v!==""&&v!=null&&+v==f.a:Math.abs(toNum(v)-f.a)<=Math.max(.006,Math.abs(f.a)*.004)+(f.a==7.08?.006:0);
+const okField=(f,s,j)=>okVal(f,s.v[j])&&(f.o||!f.u||s.u[j]==f.u);
+function partScore(p,s){
+ if(p.k=="mc")return s.mc==p.c?p.m:0;
+ if(p.k=="order")return s.seq.length==p.steps.length&&s.seq.every((x,i)=>x==i)?p.m:0;
+ if(p.k=="num")return p.f.reduce((a,f,j)=>a+(okField(f,s,j)?f.m:0),0);
+ return p.pts.reduce((a,x,j)=>a+(s.tick[j]?x[0]:0),0);
+}
+/* learn mode: opening the solution before checking forfeits auto-marked parts */
+const score=k=>{const q=Q[k],s=st(k);return r1(q.parts.reduce((a,p,i)=>a+(p.k!="self"&&run.mode=="learn"&&(!s.checked||s.peek)?0:partScore(p,s.p[i])),0))};
+const answered=k=>st(k).p.some(s=>s.mc!=null||s.seq.length||s.v.some(x=>String(x??"").trim())||s.tick.some(Boolean));
+const hasAuto=q=>q.parts.some(p=>p.k!="self");
+const selfList=(p,s,k,i)=>p.pts.map((x,j)=>`<label class="chk"><input type="checkbox" ${s.tick[j]?"checked":""} onchange="tickit(${k},${i},${j},this.checked)"><span>${x[1]} <b>(${fm(x[0])})</b></span></label>`).join("");
+function tickit(k,i,j,v){st(k).p[i].tick[j]=v}
+function partHTML(q,k,p,s,i){
+ const learn=run.mode=="learn",st_=st(k),done=learn&&st_.checked;
+ let h=q.parts.length>1||p.label?`<div class="part"><p><b>${p.label||""}</b> <span class="mute">${fm(p.m)} mark${p.m==1?"":"s"}</span></p>`:"<div>";
+ if(p.k=="mc"){h+=p.o.map((o,j)=>`<button class="opt ${s.mc==j?(done?(j==p.c?"good":"bad"):"on"):""}" aria-pressed="${s.mc==j}" ${done?"disabled":""} onclick="pick(${i},${j})"><i>${"ABCD"[j]}</i>${o}</button>`).join("");if(done)h+=`<div class="step">${s.mc==p.c?"":"Correct answer: "+"ABCD"[p.c]+". "}${p.why}</div>`}
+ if(p.k=="order"){
+  h+=s.seq.map((x,n)=>`<button class="opt on" ${done?"disabled":""} onclick="unseq(${i},${n})"><i>${n+1}</i>${p.steps[x]}</button>`).join("");
+  const rest=s.mix.filter(x=>!s.seq.includes(x));
+  if(rest.length)h+=`<p class="mute">Tap the ${s.seq.length?"next":"first"} step</p>`+rest.map(x=>`<button class="opt" ${done?"disabled":""} onclick="seq(${i},${x})"><i>＋</i>${p.steps[x]}</button>`).join("");
+  if(done)h+=partScore(p,s)?'<span class="ok">✓ Correct order</span>':'<span class="no">✗ Order not right yet</span>';
+ }
+ if(p.k=="num")h+=p.f.map((f,j)=>{const id=`f${i}_${j}`,set_=`st(${k}).p[${i}]`;
+  let c=f.o?`<select id="${id}" ${done?"disabled":""} onchange="${set_}.v[${j}]=this.value"><option value="">Choose</option>${f.o.map((o,n)=>`<option value="${n}" ${s.v[j]===String(n)?"selected":""}>${o}</option>`).join("")}</select>`
+  :`<input type="text" id="${id}" inputmode="text" autocomplete="off" value="${esc(s.v[j]||"")}" ${done?"readonly":""} oninput="${set_}.v[${j}]=this.value">`+(f.u?`<select aria-label="Unit for ${f.label}" ${done?"disabled":""} onchange="${set_}.u[${j}]=this.value"><option value="">Unit</option>${UNITS.map(u=>`<option ${s.u[j]==u?"selected":""}>${u}</option>`).join("")}</select>`:"");
+  let m="";if(done)m=okField(f,s,j)?'<span class="ok">✓</span>':`<span class="no">✗ ${okVal(f,s.v[j])?"check the unit":""}</span>`;
+  return `<div class="row"><label style="min-width:104px;max-width:104px" for="${id}">${f.label}</label>${c}${m}</div>`}).join("");
+ if(p.k=="self"){
+  if(!learn)h+=`<p class="mute">Write your answer on paper. You will mark it after you submit.</p><label class="chk"><input type="checkbox" ${s.v[0]?"checked":""} onchange="st(${k}).p[${i}].v[0]=this.checked?'1':''"><span>I have written this answer</span></label>`;
+  else if(s.open)h+=`<p class="mute">Tick each point your answer has.</p>`+selfList(p,s,k,i);
+  else h+=`<p class="mute">Write it on paper first.</p><button onclick="openSelf(${i})">Show answer and self-mark</button>`;
+ }
+ return h+"</div>";
+}
+const solOf=q=>q.sol||q.parts.filter(p=>p.k=="order").flatMap(p=>p.steps);
+const modelHTML=q=>q.parts.map(p=>(p.label?`<p><b>${p.label}</b></p>`:"")+(p.k=="mc"?`<div class="step">${"ABCD"[p.c]}. ${p.o[p.c]}<br>${p.why}</div>`:p.k=="order"?p.steps.map((x,i)=>`<div class="step">${i+1}. ${x}</div>`).join(""):p.k=="self"?p.pts.map(x=>`<div class="step">${x[1]} (${fm(x[0])})</div>`).join(""):p.f.map(f=>`<div class="step">${f.label}: ${f.o?f.o[f.a]:f.a+" "+f.u}</div>`).join(""))).join("")+(q.sol||[]).map(x=>`<div class="step">${x}</div>`).join("");
+function show(){
+ const k=run.list[run.i],q=Q[k],s=st(k),learn=run.mode=="learn",last=run.i==run.list.length-1;
+ const pal=run.list.map((x,n)=>{let c=answered(x)?"done":"";if(learn&&st(x).checked&&!st(x).peek&&hasAuto(Q[x]))c=score(x)==Q[x].m?"good":c;return `<button class="${c}${n==run.i?" now":""}" aria-label="Question ${x+1}${c?", answered":""}" onclick="jump(${n})">${x+1}</button>`}).join("");
+ let h=`<div class="top"><div class="head"><button onclick="leave()">✕ Exit</button><span><b>${SEC[q.sec][1]}</b></span>${learn?'<span class="mute">Learn</span>':`<b id="clock">${left()}</b>`}</div><div class="pal">${pal}</div></div>`;
+ if(ask){const n=run.list.filter(x=>!answered(x)).length;h+=`<div class="card" role="alertdialog"><h2>${ask=="exit"?"Leave this session?":"Submit your test?"}</h2><p>${ask=="exit"?"Your answers in this session will be lost.":n?n+(n>1?" questions are":" question is")+" still unanswered.":"All questions are answered."}</p><div class="seg"><button onclick="ask='';show()">Keep going</button><button class="pri" onclick="${ask=="exit"?"home()":"endTest()"}">${ask=="exit"?"Leave":"Submit"}</button></div></div>`}
+ h+=`<div class="card"><div class="mute">Q${k+1} · ${CH[q.c]} · ${q.m} mark${q.m>1?"s":""} · about ${fm(q.m*1.5)} min · <span class="stars">${"★".repeat(q.s)}</span></div><div class="q">${q.q}</div>`;
+ const showDg=q.dg&&(!q.after||(learn&&(s.checked||s.steps||s.p.some(p=>p.open))));
+ if(showDg)h+=DG[q.dg]();
+ h+=q.parts.map((p,i)=>partHTML(q,k,p,s.p[i],i)).join("");
+ if(learn){
+  if(hasAuto(q)){const autos=q.parts.map((p,i)=>[p,i]).filter(([p])=>p.k!="self"),full=autos.every(([p,i])=>Math.abs(partScore(p,s.p[i])-p.m)<.001);
+   if(s.checked)h+=`<div class="banner ${full?"ok":"no"}" role="status">${full?"Well done! All checked parts are correct.":"Not quite. Try a hint or look at the steps."}${s.peek?" (Solution was opened first, so no marks for these parts.)":""}</div>`;
+   h+=`<div class="seg">${s.checked?`<button onclick="retry()">↺ Try again</button>`:`<button class="pri" onclick="check()">Check answer</button>`}</div>`}
+  const sol=solOf(q);
+  h+=`<div class="seg"><button onclick="hint()">💡 Hint</button>${sol.length?`<button onclick="step()" ${s.steps>=sol.length?"disabled":""}>Step ${Math.min(s.steps+1,sol.length)} of ${sol.length}</button>`:""}</div>`;
+  if(s.hint)h+=`<div class="step">💡 ${q.h}</div>`;
+  h+=sol.slice(0,s.steps).map(x=>`<div class="step">${x}</div>`).join("");
+  if(q.note&&(s.checked||s.steps||s.p.some(p=>p.open)))h+=`<p class="mute">Note: ${q.note}</p>`;
+ }
+ h+=`</div><div class="nav"><div><button onclick="go(-1)" ${run.i?"":"disabled"}>← Back</button>${!last?`<button class="pri" onclick="go(1)">Next →</button>`:`<button class="pri" onclick="${learn?"finish()":"submit()"}">${learn?"See results":"Submit test"}</button>`}</div></div>`;
+ app.innerHTML=h;
+ const n=$(".pal .now");if(n)n.parentNode.scrollLeft=n.offsetLeft-n.parentNode.clientWidth/2;
+}
+const cur=()=>st(run.list[run.i]);
+function pick(i,j){cur().p[i].mc=j;show()}
+function seq(i,x){cur().p[i].seq.push(x);show()}
+function unseq(i,n){cur().p[i].seq.splice(n,1);show()}
+function openSelf(i){cur().p[i].open=true;show()}
+function hint(){cur().hint=true;show()}
+function step(){const s=cur();s.steps++;if(!s.checked)s.peek=true;show()}
+function check(){cur().checked=true;show()}
+function retry(){cur().checked=false;show()}
+function jump(n){run.i=n;ask="";show();scrollTo(0,0)}
+function go(d){jump(run.i+d)}
+function leave(){ask="exit";show();scrollTo(0,0)}
+function submit(){ask="submit";show();scrollTo(0,0)}
+function endTest(){
+ if(!run||run.done)return;clearInterval(timer);run.done=true;ask="";
+ const w=run.list.filter(k=>Q[k].parts.some(p=>p.k=="self"));
+ if(!w.length)return finish();
+ app.innerHTML=`${BRAND}<h1>Mark your written answers</h1><p class="mute">Time is stopped. Tick only the points that are on your paper.</p>`+w.map(k=>`<div class="card"><b>Q${k+1}</b><div>${Q[k].q}</div>${Q[k].parts.map((p,i)=>p.k=="self"?`<p><b>${p.label}</b></p>${selfList(p,st(k).p[i],k,i)}`:"").join("")}</div>`).join("")+`<button class="pri" style="width:100%" onclick="finish()">Show my score</button>`;
+ scrollTo(0,0);
+}
+function finish(){
+ run.done=true;clearInterval(timer);
+ const got=r1(run.list.reduce((a,k)=>a+score(k),0)),max=marks(run.list),pc=Math.round(got/max*100),who=S.name.trim();
+ if(run.full){best[run.sec]=Math.max(best[run.sec]||0,pc);try{localStorage.setItem("veaSciBest",JSON.stringify(best))}catch(e){}}
+ const wrong=run.list.filter(k=>score(k)<Q[k].m-.001);
+ app.innerHTML=`${BRAND}<div class="card" style="text-align:center"><h1>${pc==100?"Full marks":pc>=75?"Great work":pc>=40?"Good effort":"Keep practising"}${who?", "+esc(who):""}</h1><div class="ring" style="background:conic-gradient(var(--acc2) ${pc}%,var(--line) 0)"><div>${pc}%</div></div><p>${fm(got)} out of ${max} marks</p><p class="mute">Includes your self-marked written answers.</p></div>
+ <div class="row">${wrong.length?`<button class="pri" id="again">Revise ${wrong.length} question${wrong.length>1?"s":""}</button>`:""}<button onclick="home()">Home</button></div>
+ ${wrong.map(k=>`<details class="card"><summary>Q${k+1}: ${CH[Q[k].c]} (${fm(score(k))}/${Q[k].m})</summary><div class="q">${Q[k].q}</div>${Q[k].dg?DG[Q[k].dg]():""}${modelHTML(Q[k])}${Q[k].note?`<p class="mute">Note: ${Q[k].note}</p>`:""}</details>`).join("")}`;
+ scrollTo(0,0);
+ const a=$("#again");if(a)a.onclick=()=>{ask="";run={sec:run.sec,list:wrong,i:0,mode:"learn",st:{},done:false,full:false};show();scrollTo(0,0)};
+}
+/* Explore labs */
+const sl=(id,label,min,max,val,step_=1)=>`<label>${label}: <b id="${id}v">${val}</b><input type="range" id="${id}" min="${min}" max="${max}" step="${step_}" value="${val}"></label>`;
+const V=id=>+$("#"+id).value;
+const f2=x=>String(Math.round(x*100)/100);
+const plot=(pts,c="var(--acc)")=>PL(pts.map(p=>p.join(",")).join(" "),c);
+const LABS=[
+["Lens",sl("u","Object distance (cm)",5,80,30)+sl("f","Focal length (cm)",10,30,20),()=>{const u=V("u"),f=V("f");if(u==f)return "<p>Object at F: the image forms at infinity.</p>";const v=1/(1/f-1/u),m=-v/u,k=160/Math.max(80,Math.abs(v)),h=Math.min(30,80/Math.abs(m)),X=x=>180+x*k;return `<svg viewBox="0 0 360 220">${L(5,110,355,110,"var(--mute)")}${L(180,15,180,205,"var(--acc)")}${AR2(X(-u),110,X(-u),110-h)}${AR2(X(v),110,X(v),110-m*h,"var(--acc2)")}${C(X(-f),110,3,"var(--ink)")}${C(X(f),110,3,"var(--ink)")}</svg><p>v = <b>${f2(v)} cm</b>, m = <b>${f2(m)}</b><br>${v>0?"Real and inverted":"Virtual and erect"}, ${Math.abs(m)>1?"enlarged":Math.abs(m)<1?"diminished":"same size"}</p>`}],
+["Resistors",sl("a","Series resistor (Ω)",1,12,4)+sl("b","Parallel resistor 1 (Ω)",1,12,6)+sl("c","Parallel resistor 2 (Ω)",1,12,3)+sl("vv","Battery (V)",1,24,12),()=>{const p=1/(1/V("b")+1/V("c")),Rt=V("a")+p,I=V("vv")/Rt;return `<p>Parallel part = ${f2(p)} Ω<br>Total resistance = <b>${f2(Rt)} Ω</b><br>Total current = <b>${f2(I)} A</b><br>Current in parallel resistors: ${f2(I*p/V("b"))} A and ${f2(I*p/V("c"))} A<br>Total power = <b>${f2(V("vv")*I)} W</b></p>`}],
+["10% law",sl("e","Energy in grass (J)",1000,50000,20000,1000),()=>["Grass","Grasshopper","Frog","Snake"].map((n,i)=>`<p>${n}: <b>${f2(V("e")/10**i)} J</b></p><div class="bar"><i style="width:${100/10**i}%"></i></div>`).join("")],
+["Myopia lens",sl("x","Far point of the myopic eye (m)",0.5,5,2,0.5),()=>`<p>Lens needed: <b>concave</b><br>f = −${f2(V("x"))} m, P = <b>−${f2(1/V("x"))} D</b></p>`]
+];
+function lab(t){
+ app.innerHTML=`${BRAND}<button onclick="home()">← Home</button><h1>Explore: ${LABS[t][0]}</h1><div class="card"><div id="out" aria-live="polite"></div>${LABS[t][1]}</div>`;
+ const all=()=>document.querySelectorAll("input[type=range]");
+ const draw=()=>{all().forEach(e=>$("#"+e.id+"v").textContent=e.value);$("#out").innerHTML=LABS[t][2]()};
+ all().forEach(e=>e.oninput=draw);draw();scrollTo(0,0);
+}
+home();
+</script>
+<script>
+const VEA=(()=>{
+ const day=(o=0)=>{const d=new Date(Date.now()+o*864e5);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+ let D={xp:0,streak:0,last:"",day:"",today:{},got:{},rev:{},cont:null};
+ const load=()=>{try{Object.assign(D,JSON.parse(localStorage.getItem("vea1")||"{}"))}catch(e){}if(D.day!=day()){D.day=day();D.today={}}};
+ const save=()=>{try{localStorage.setItem("vea1",JSON.stringify(D))}catch(e){}};
+ load();
+ /* one missed day is forgiven */
+ const streak=()=>D.last&&D.last>=day(-2)?D.streak:0;
+ function toast(t){const e=document.createElement("div");e.className="toast";e.setAttribute("role","status");e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),1900)}
+ function log(course,id,full){
+  load();const k=course+":"+id,was=D.today[k];if(was=="f")return;
+  let xp=0;if(!was)xp=full?10:3;else if(full)xp=7;
+  if(D.last!=day()){D.streak=streak()+1;D.last=day()}
+  if(full){D.got[k]=1;const r=D.rev[k];if(r&&!was){r.box++;if(r.box>2)delete D.rev[k];else r.due=day([0,3,7][r.box])}}
+  else if(!was)D.rev[k]={box:0,due:day(1)};
+  D.today[k]=full?"f":"a";D.xp+=xp;save();if(xp)toast("+"+xp+" points"+(full?" ⭐":""));
+ }
+ const due=c=>Object.keys(D.rev).filter(k=>k.startsWith(c+":")&&D.rev[k].due<=day()).map(k=>+k.split(":")[1]);
+ const daily=(c,n)=>{let h=2166136261;for(const ch of day()+c)h=Math.imul(h^ch.charCodeAt(0),16777619)>>>0;const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;const j=(h>>>16)%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,5)};
+ return {D:()=>D,log,streak,due,daily,toast,cont(href,label){load();D.cont={href,label};save()}};
+})();
+
+const logQ=k=>VEA.log("s",k,score(k)>=Q[k].m-.001);
+{const c=check;check=function(){c();logQ(run.list[run.i])}
+ const j=jump;jump=function(n){const k=run.list[run.i];if(answered(k))logQ(k);j(n)}
+ const f=finish;finish=function(){const was=run.mode=="test"||true;if(was)run.list.forEach(k=>{if(answered(k))logQ(k)});f()}}
+function openSet(list,title){if(!list.length){home();VEA.toast(title);return}S.mode="learn";run={sec:-1,list,i:0,mode:"learn",st:{},done:false,full:false};ask="";clearInterval(timer);show();scrollTo(0,0)}
+function route(){const h=location.hash;let m;if(h=="#daily")openSet(VEA.daily("s",Q.length),"");else if(h=="#review")openSet(VEA.due("s"),"Nothing due today 🎉");else if(m=h.match(/^#c(\d+)$/)){openSet(pool(-1,+m[1]),"No questions here");VEA.cont("science.html#c"+m[1],"Science: "+CH[+m[1]])}}
+route();addEventListener("hashchange",route);
+
+/* flowing dots on currents, rays and waves */
+new MutationObserver(()=>{document.querySelectorAll('figure svg [stroke="var(--acc2)"],#out svg [stroke="var(--acc2)"]').forEach(e=>{if(/^(line|polyline|path)$/.test(e.tagName))e.classList.add("flow")})}).observe(document.getElementById("app"),{childList:true,subtree:true});
+</script>
+</body>
+</html>
