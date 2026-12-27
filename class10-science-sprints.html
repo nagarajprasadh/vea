@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Visesh Edu Academy: Class X Science Sprints</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%2264%22%20height%3D%2264%22%20role%3D%22img%22%20aria-label%3D%22Visesh%20Edu%20Academy%20logo%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2226%22%20fill%3D%22%232e2378%22/%3E%3Cpath%20class%3D%22v%22%20pathLength%3D%221%22%20d%3D%22M18%2030%20L42%2076%20L50%2076%20L50%2062%20L62%2062%20L62%2048%20L74%2048%20L74%2036%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20class%3D%22sp%22%20d%3D%22M77%208%20L80.5%2017.5%20L90%2021%20L80.5%2024.5%20L77%2034%20L73.5%2024.5%20L64%2021%20L73.5%2017.5%20Z%22%20fill%3D%22%23ffb02e%22/%3E%3C/svg%3E"><style>
+:root{--bg:#f5f4fb;--card:#fff;--ink:#1d1b38;--mute:#605d7c;--line:#dedcee;--acc:#3b2f8f;--on:#fff;--acc2:#d97706;--ok:#17733f;--no:#b3261e;--soft:#eeecfa;--okbg:#e5f5ec;--nobg:#fdecea;--sh:0 2px 10px rgba(40,30,100,.07)}
+@media (prefers-color-scheme:dark){:root{--bg:#121124;--card:#1b1a33;--ink:#ecebf8;--mute:#aaa7c6;--line:#34325a;--acc:#a99cff;--on:#171334;--acc2:#ffb347;--ok:#74d69d;--no:#ff9189;--soft:#27244a;--okbg:#15342a;--nobg:#3d1f26;--sh:none}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:12px 14px 90px}
+h1{font-size:1.5rem;margin:.2em 0;line-height:1.25}h2{font-size:1.05rem;margin:0 0 .6em}
+.brand{display:flex;gap:10px;align-items:center;margin:4px 0 12px}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:800;font-size:1.1rem;border-bottom:4px solid var(--acc2);flex:none}
+.brand b{display:block;line-height:1.2}.brand span{font-size:.82rem;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0;box-shadow:var(--sh)}
+button{font:inherit;min-height:46px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 16px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--acc)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:700}
+button.on{border-color:var(--acc);background:var(--soft);font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+button.opt:disabled{opacity:.9}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin:8px 0}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:8px 0}
+.opt i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--soft);display:grid;place-items:center;flex:none;font-weight:700}
+.opt.on i{background:var(--acc);color:var(--on)}
+.opt.good{border-color:var(--ok);background:var(--okbg)}.opt.bad{border-color:var(--no);background:var(--nobg)}
+.topic{display:flex;gap:8px;margin:8px 0}
+.topic .go{flex:1;display:flex;gap:12px;align-items:center;text-align:left}
+.ico{width:40px;height:40px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-weight:700;color:var(--acc);flex:none}
+.topic small{display:block;color:var(--mute);font-weight:400}
+input[type=text]{font:inherit;width:130px;min-height:46px;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input.name{width:100%}
+input[type=range]{width:100%;height:32px;accent-color:var(--acc)}
+.mute{color:var(--mute);font-size:.9rem}.stars{color:var(--acc2);letter-spacing:2px}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--no);font-weight:600}
+.banner{border-radius:12px;padding:10px 14px;margin:10px 0;font-weight:700}
+.banner.ok{background:var(--okbg)}.banner.no{background:var(--nobg)}
+.q{font-size:1.08rem;margin:6px 0 10px}
+.step{border-left:4px solid var(--acc);padding:8px 12px;margin:8px 0;background:var(--soft);border-radius:0 10px 10px 0}
+table{border-collapse:collapse;width:100%;font-size:.88rem;text-align:center}td,th{border:1px solid var(--line);padding:5px}
+.scroll{overflow-x:auto}
+svg{width:100%;height:auto;max-height:320px;touch-action:none}
+svg text{fill:var(--ink);font-size:13px}
+.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.grid6 div{border:1px solid var(--line);border-radius:6px;text-align:center;font-size:.8rem;padding:7px 0}
+.grid6 div.hit{background:var(--acc);color:var(--on)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc2)}
+.top{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+#clock{font-variant-numeric:tabular-nums;font-size:1.15rem}#clock.low{color:var(--no)}
+.pal{display:flex;gap:6px;overflow-x:auto;padding:4px 2px}
+.pal button{min-height:40px;min-width:40px;padding:0;border-radius:50%;flex:none;font-size:.9rem}
+.pal .done{background:var(--soft);border-color:var(--acc)}.pal .good{background:var(--okbg);border-color:var(--ok)}.pal .bad{background:var(--nobg);border-color:var(--no)}
+.pal .now{outline:3px solid var(--acc2);outline-offset:-1px;font-weight:800}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));z-index:3}
+.nav div{max-width:692px;margin:0 auto;display:grid;grid-template-columns:1fr 2fr;gap:10px}
+.ring{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;margin:6px auto 12px}
+.ring div{width:104px;height:104px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:1.8rem;font-weight:800}
+summary{cursor:pointer;font-weight:600}
+figure{margin:12px 0;text-align:center}figure svg{max-height:240px}
+.sec{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:8px 0}
+select{font:inherit;min-height:46px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:6px;max-width:100%}
+.part{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:6px 0;padding:10px;border:1.5px solid var(--line);border-radius:12px}
+.chk input{width:22px;height:22px;flex:none;accent-color:var(--acc)}
+.row input[type=text]{width:92px}
+
+.lg .v{stroke-dasharray:1;animation:draw 1.4s ease both}.lg .sp{transform-origin:77px 21px;animation:tw 2.4s ease-in-out 1.2s infinite}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes tw{50%{transform:scale(1.25) rotate(45deg)}}
+.flow{stroke-dasharray:2 9!important;stroke-linecap:round;stroke-width:4!important;animation:march 1s linear infinite}
+@keyframes march{to{stroke-dashoffset:-22}}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#2e2378;color:#fff;border-radius:30px;padding:10px 20px;font-weight:700;z-index:20;animation:rise 1.8s ease forwards;pointer-events:none;white-space:nowrap}
+@keyframes rise{0%{opacity:0;translate:0 20px}15%,75%{opacity:1;translate:0 0}100%{opacity:0;translate:0 -30px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body.still *{animation-play-state:paused!important}
+.q{overflow-wrap:anywhere}.note{font-size:.88rem;background:var(--soft);border:1px dashed var(--acc2);border-radius:10px;padding:8px 10px}.opt span{flex:1;min-width:0}.tag{font-style:normal;font-size:.75rem;font-weight:700;white-space:nowrap}.chk{display:flex;gap:10px;font-size:.88rem;color:var(--mute);margin:12px 0}.row{display:flex;gap:10px;flex-wrap:wrap}svg.lg{width:46px;height:46px;flex:none}a{color:var(--acc)}.hub{display:flex;gap:14px;text-decoration:none;color:var(--ink)}.hub .ico{font-size:2rem}.hub small{display:block;color:var(--mute)}.hub em{color:var(--ok);font-style:normal;font-weight:700}</style></head><body><main><div class="brand"><svg class="lg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="46" height="46" role="img" aria-label="Visesh Edu Academy logo"><rect width="100" height="100" rx="26" fill="#2e2378"/><path class="v" pathLength="1" d="M18 30 L42 76 L50 76 L50 62 L62 62 L62 48 L74 48 L74 36" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path class="sp" d="M77 8 L80.5 17.5 L90 21 L80.5 24.5 L77 34 L73.5 24.5 L64 21 L73.5 17.5 Z" fill="#ffb02e"/></svg><div><b>Visesh Edu Academy</b><span>Adhyapana School, CBSE · Class X Science</span></div></div><h1>Science Sprints</h1><p class="mute">200 objective questions for the CBSE Board Examination, February 2027. Each sprint has 40 MCQs and 10 Assertion and Reason questions.</p><a class="card hub" href="class10-science-sprint1.html"><span class="ico">🫀</span><span><b>Sprint 1: Life Processes</b><small>Q1 to Q50 · 50 questions · 40 minutes<br><em id="b1"></em></small></span></a><a class="card hub" href="class10-science-sprint2.html"><span class="ico">🧠</span><span><b>Sprint 2: Life Processes, Control and Coordination</b><small>Q51 to Q100 · 50 questions · 40 minutes<br><em id="b2"></em></small></span></a><a class="card hub" href="class10-science-sprint3.html"><span class="ico">🌸</span><span><b>Sprint 3: How do Organisms Reproduce?</b><small>Q101 to Q150 · 50 questions · 40 minutes<br><em id="b3"></em></small></span></a><a class="card hub" href="class10-science-sprint4.html"><span class="ico">🧬</span><span><b>Sprint 4: Heredity and Our Environment</b><small>Q151 to Q200 · 50 questions · 40 minutes<br><em id="b4"></em></small></span></a><p class="mute">This material is AI-generated for practice. It has no affiliation with, and is not endorsed by, the Central Board of Secondary Education (CBSE).</p></main><script>for(const k of [1,2,3,4])try{const b=JSON.parse(localStorage.getItem("veaSprint"+k)||"{}").best;if(b!=null)document.getElementById("b"+k).textContent="Your best: "+b+"/50"}catch(e){}</script></body></html>
